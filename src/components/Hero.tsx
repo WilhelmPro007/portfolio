@@ -61,7 +61,7 @@ const Hero = ({ isLoading }: { isLoading?: boolean }) => {
                             Ver Proyectos
                         </a>
                         <a
-                            href="https://drive.google.com/file/d/1Op9wROzeoSUZnLXclECeCeJal6dF4V6M/view?usp=sharing"
+                            href="https://drive.google.com/file/d/1fy_RZvTT0H5sYGaf5yhjqYmPt0GzHucR/view?usp=sharing"
                             target="_blank"
                             className="px-8 py-4 border border-white/20 font-bold uppercase tracking-widest text-xs rounded-sm hover:bg-white/5 transition-all duration-300 text-center"
                         >
