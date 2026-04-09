@@ -48,15 +48,16 @@ const Navbar = () => {
         <nav ref={navRef} className={`fixed top-0 left-0 w-full z-50 transition-colors duration-300 ${isMenuOpen ? 'bg-bg-deep' : 'glass-effect border-b border-white/5 bg-black/20 backdrop-blur-md'}`}>
             <div className="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
                 <div className={`flex items-center gap-2 transition-opacity duration-300 ${isMenuOpen ? 'opacity-0 pointer-events-none' : 'opacity-100'}`}>
-                    <span className="text-xl font-black italic tracking-tighter text-primary-blue">WR</span>
-                    <span className="hidden sm:inline-block h-4 w-[1px] bg-white/20 mx-2"></span>
-                    <span className="hidden sm:inline-block text-sm font-semibold tracking-widest uppercase">Wilhelm Reyes</span>
+                    <a href="#" className="text-xl font-black italic tracking-tighter text-primary-blue">WR</a>
+                    <a href="#" className="hidden sm:inline-block h-4 w-[1px] bg-white/20 mx-2"></a>
+                    <a href="#" className="hidden sm:inline-block text-sm font-semibold tracking-widest uppercase">Wilhelm Reyes</a>
                 </div>
 
                 {/* Desktop Menu */}
                 <div className="hidden md:flex gap-8 text-xs font-bold uppercase tracking-widest">
                     <Link href="#proyectos" className="py-2 hover:text-primary-blue transition-colors duration-300">Proyectos</Link>
                     <Link href="#sobre-mi" className="py-2 hover:text-primary-blue transition-colors duration-300">Sobre mí</Link>
+                    <Link href="#contacto" className="py-2 hover:text-primary-blue transition-colors duration-300">Contacto</Link>
                     <Link href="https://drive.google.com/file/d/1PQrt8HJ1UUfKH2KGlY1ZjcHi6ru44yn9/view?usp=sharing" target="_blank" className="py-2 px-4 border border-primary-blue rounded-sm hover:bg-primary-blue/10 transition-all duration-300 blue-glow">CV</Link>
                 </div>
 

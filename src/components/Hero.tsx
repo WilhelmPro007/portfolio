@@ -29,7 +29,7 @@ const Hero = ({ isLoading }: { isLoading?: boolean }) => {
     }, { scope: containerRef, dependencies: [isLoading] });
 
     return (
-        <section ref={containerRef} className="relative min-h-[90vh] flex flex-col justify-center items-center px-8 overflow-hidden">
+        <section ref={containerRef} className="relative min-h-[100vh] flex flex-col justify-center items-center px-8 overflow-hidden">
             {/* Fondo Decorativo Estilo Persona */}
             <div className="absolute top-1/2 right-0 -translate-y-1/2 w-1/2 h-full -z-10 opacity-20 hidden md:block">
                 <div className="absolute inset-0 bg-gradient-to-l from-primary-blue/30 to-transparent"></div>
@@ -54,11 +54,14 @@ const Hero = ({ isLoading }: { isLoading?: boolean }) => {
                     </p>
 
                     <div className="pt-8 flex gap-4">
-                        <button className="px-8 py-4 bg-primary-blue font-bold uppercase tracking-widest text-xs rounded-sm hover:-translate-y-1 transition-transform duration-300 blue-glow">
-                            Ver Proyectos
-                        </button>
                         <a
-                            href="https://drive.google.com/file/d/1PQrt8HJ1UUfKH2KGlY1ZjcHi6ru44yn9/view?usp=sharing"
+                            href="#proyectos"
+                            className="px-8 py-4 bg-primary-blue font-bold uppercase tracking-widest text-xs rounded-sm hover:-translate-y-1 transition-transform duration-300 blue-glow"
+                        >
+                            Ver Proyectos
+                        </a>
+                        <a
+                            href="https://drive.google.com/file/d/1Op9wROzeoSUZnLXclECeCeJal6dF4V6M/view?usp=sharing"
                             target="_blank"
                             className="px-8 py-4 border border-white/20 font-bold uppercase tracking-widest text-xs rounded-sm hover:bg-white/5 transition-all duration-300 text-center"
                         >
