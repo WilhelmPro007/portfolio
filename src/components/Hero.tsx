@@ -3,6 +3,7 @@
 import { useGSAP } from '@gsap/react';
 import gsap from 'gsap';
 import { useRef } from 'react';
+import { SITE_LINKS } from '@/data/site';
 
 const Hero = ({ isLoading }: { isLoading?: boolean }) => {
     const containerRef = useRef(null);
@@ -39,7 +40,7 @@ const Hero = ({ isLoading }: { isLoading?: boolean }) => {
             <div className="max-w-7xl w-full flex flex-col justify-center items-start">
                 <div className="max-w-4xl space-y-4">
                     <span className="text-primary-blue font-bold tracking-[0.3em] uppercase text-sm inline-block animate-reveal">
-                        Ingeniería de Sistemas + Desarrollo de Software
+                        Java · Spring Boot · Arquitectura de Software
                     </span>
 
                     <h1 ref={titleRef} className="text-6xl sm:text-8xl font-black tracking-tighter leading-none uppercase">
@@ -48,9 +49,9 @@ const Hero = ({ isLoading }: { isLoading?: boolean }) => {
                     </h1>
 
                     <p ref={subtitleRef} className="text-lg sm:text-2xl text-text-muted max-w-2xl leading-relaxed">
-                        De la infraestructura al código: Desarrollador
-                        <span className="text-white font-bold mx-2 italic">Fullstack & Mobile</span>
-                        especializado en crear soluciones robustas desde la base.
+                        <span className="text-white font-bold italic">Java Fullstack Developer & Software Architect</span>
+                        <span className="mx-2">—</span>
+                        diseño y construyo soluciones completas, desde la arquitectura y el código hasta la automatización y el despliegue en VPS.
                     </p>
 
                     <div className="pt-8 flex gap-4">
@@ -61,8 +62,9 @@ const Hero = ({ isLoading }: { isLoading?: boolean }) => {
                             Ver Proyectos
                         </a>
                         <a
-                            href="https://drive.google.com/file/d/1fy_RZvTT0H5sYGaf5yhjqYmPt0GzHucR/view?usp=sharing"
+                            href={SITE_LINKS.cv}
                             target="_blank"
+                            rel="noopener noreferrer"
                             className="px-8 py-4 border border-white/20 font-bold uppercase tracking-widest text-xs rounded-sm hover:bg-white/5 transition-all duration-300 text-center"
                         >
                             Descargar CV

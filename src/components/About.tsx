@@ -9,35 +9,35 @@ const About = () => {
                     <div className="space-y-3">
                         <span className="text-secondary-cyan font-bold tracking-[0.4em] uppercase text-xs">La Base Técnica</span>
                         <h2 className="text-5xl sm:text-7xl font-black uppercase tracking-tighter leading-none">
-                            Core <br /> <span className="text-secondary-cyan border-text">Foundation</span>
+                            Ingeniería <br /> <span className="text-secondary-cyan border-text">End-to-End</span>
                         </h2>
                     </div>
                     <div className="space-y-8 text-text-muted text-lg leading-relaxed max-w-xl">
                         <p>
-                            Mi viaje comenzó en la intersección del <span className="text-white font-bold">Hardware y la Infraestructura</span>. Con 4 años de experiencia en soporte técnico y 2 años de desarrollo, entiendo los sistemas desde su núcleo físico. Esta perspectiva me permite escribir código que no solo funciona, sino que respeta el entorno donde se ejecuta.
+                            Mi experiencia conecta <span className="text-white font-bold">software, hardware e infraestructura</span>. Diseño la solución, desarrollo frontend y backend, integro sus componentes y la llevo a producción con una visión completa del sistema.
                         </p>
                         <p>
-                            Como Desarrollador , he trabajado en la implementación de plataformas <span className="text-white font-bold">Fintech de alta seguridad</span> y herramientas <span className="text-white font-bold">Agrotech</span> que optimizan el rendimiento real. Mi enfoque es pragmático: <span className="italic text-secondary-cyan">Primero el problema, luego la arquitectura, siempre el resultado.</span>
+                            He ejercido funciones de <span className="text-white font-bold">arquitectura de software</span> en soluciones de comercio, automatización, Fintech, Agrotech y HR Tech. Con Java, Spring Boot y tecnologías web construyo plataformas mantenibles y orientadas a la operación real. <span className="italic text-secondary-cyan">Primero el problema, luego la arquitectura, siempre el resultado.</span>
                         </p>
                     </div>
                 </div>
 
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
                     <div className="glass-effect p-10 border-l-4 border-primary-blue hover:bg-white/10 transition-colors duration-300">
-                        <h4 className="text-3xl font-black uppercase tracking-tighter mb-2 text-white italic">2+ Años</h4>
-                        <p className="text-xs font-bold text-text-muted uppercase tracking-widest">Experiencia</p>
+                        <h4 className="text-3xl font-black uppercase tracking-tighter mb-2 text-white italic">JAVA</h4>
+                        <p className="text-xs font-bold text-text-muted uppercase tracking-widest">Spring Boot Backend</p>
                     </div>
                     <div className="glass-effect p-10 border-l-4 border-secondary-cyan hover:bg-white/10 transition-colors duration-300">
-                        <h4 className="text-3xl font-black uppercase tracking-tighter mb-2 text-white italic">FULLSTACK</h4>
-                        <p className="text-xs font-bold text-text-muted uppercase tracking-widest">Web & Mobile Expert</p>
+                        <h4 className="text-3xl font-black uppercase tracking-tighter mb-2 text-white italic">ARCHITECT</h4>
+                        <p className="text-xs font-bold text-text-muted uppercase tracking-widest">Diseño de Soluciones</p>
                     </div>
                     <div className="glass-effect p-10 border-l-4 border-primary-blue/40 hover:bg-white/10 transition-colors duration-300">
-                        <h4 className="text-3xl font-black uppercase tracking-tighter mb-2 text-white italic">HACKATHON</h4>
-                        <p className="text-xs font-bold text-text-muted uppercase tracking-widest">2x National Finalist</p>
+                        <h4 className="text-3xl font-black uppercase tracking-tighter mb-2 text-white italic">AUTOMATION</h4>
+                        <p className="text-xs font-bold text-text-muted uppercase tracking-widest">Procesos Digitales</p>
                     </div>
                     <div className="glass-effect p-10 border-l-4 border-secondary-cyan/40 hover:bg-white/10 transition-colors duration-300">
-                        <h4 className="text-3xl font-black uppercase tracking-tighter mb-2 text-white italic">SOLUTIONS</h4>
-                        <p className="text-xs font-bold text-text-muted uppercase tracking-widest">100% Focused Architecture</p>
+                        <h4 className="text-3xl font-black uppercase tracking-tighter mb-2 text-white italic">DEVOPS</h4>
+                        <p className="text-xs font-bold text-text-muted uppercase tracking-widest">Despliegue en VPS</p>
                     </div>
                 </div>
             </div>

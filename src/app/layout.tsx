@@ -2,8 +2,8 @@ import type { Metadata } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "Wilhelm Reyes | Desarrollador de Software",
-  description: "Portafolio profesional de Wilhelm Reyes, Desarrollador Fullstack & Mobile especializado en soluciones robustas y escalables.",
+  title: "Wilhelm Reyes | Java Fullstack Developer & Software Architect",
+  description: "Portafolio de Wilhelm Reyes: desarrollo fullstack con Java y Spring Boot, arquitectura de software, automatización y despliegue de soluciones en VPS.",
 };
 
 export default function RootLayout({

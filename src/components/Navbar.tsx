@@ -4,6 +4,7 @@ import Link from 'next/link';
 import { useGSAP } from '@gsap/react';
 import gsap from 'gsap';
 import { useRef, useState } from 'react';
+import { SITE_LINKS } from '@/data/site';
 
 const Navbar = () => {
     const navRef = useRef(null);
@@ -58,7 +59,7 @@ const Navbar = () => {
                     <Link href="#proyectos" className="py-2 hover:text-primary-blue transition-colors duration-300">Proyectos</Link>
                     <Link href="#sobre-mi" className="py-2 hover:text-primary-blue transition-colors duration-300">Sobre mí</Link>
                     <Link href="#contacto" className="py-2 hover:text-primary-blue transition-colors duration-300">Contacto</Link>
-                    <Link href="https://drive.google.com/file/d/1fy_RZvTT0H5sYGaf5yhjqYmPt0GzHucR/view?usp=sharing" target="_blank" className="py-2 px-4 border border-primary-blue rounded-sm hover:bg-primary-blue/10 transition-all duration-300 blue-glow">CV</Link>
+                    <Link href={SITE_LINKS.cv} target="_blank" rel="noopener noreferrer" className="py-2 px-4 border border-primary-blue rounded-sm hover:bg-primary-blue/10 transition-all duration-300 blue-glow">CV</Link>
                 </div>
 
                 {/* Mobile Hamburger Button */}
@@ -82,7 +83,7 @@ const Navbar = () => {
                     <Link href="#proyectos" className="hover:text-primary-blue transition-colors">Proyectos</Link>
                     <Link href="#sobre-mi" className="hover:text-primary-blue transition-colors">Sobre mí</Link>
                     <Link href="#contacto" className="hover:text-primary-blue transition-colors">Contacto</Link>
-                    <Link href="https://drive.google.com/file/d/1PQrt8HJ1UUfKH2KGlY1ZjcHi6ru44yn9/view?usp=sharing" target="_blank" className="px-8 py-4 border border-primary-blue rounded-sm text-primary-blue blue-glow">Descargar CV</Link>
+                    <Link href={SITE_LINKS.cv} target="_blank" rel="noopener noreferrer" className="px-8 py-4 border border-primary-blue rounded-sm text-primary-blue blue-glow">Descargar CV</Link>
                 </div>
             </div>
         </nav>

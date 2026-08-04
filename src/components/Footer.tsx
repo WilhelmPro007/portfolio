@@ -1,3 +1,5 @@
+import { SITE_LINKS } from '@/data/site';
+
 const Footer = () => {
     return (
         <footer id="contacto" className="py-24 px-8 border-t border-white/5 bg-bg-deep overflow-hidden">
@@ -15,7 +17,7 @@ const Footer = () => {
                         <div className="flex flex-col gap-3 text-xs text-text-muted uppercase font-bold tracking-widest">
                             <a href="#proyectos" className="hover:text-primary-blue transition-colors">Proyectos</a>
                             <a href="#sobre-mi" className="hover:text-secondary-cyan transition-colors">Sobre mí</a>
-                            <a href="https://drive.google.com/file/d/1PQrt8HJ1UUfKH2KGlY1ZjcHi6ru44yn9/view?usp=sharing" target="_blank" className="hover:text-primary-blue transition-colors">Descargar CV</a>
+                            <a href={SITE_LINKS.cv} target="_blank" rel="noopener noreferrer" className="hover:text-primary-blue transition-colors">Descargar CV</a>
                         </div>
                     </div>
                     <div className="space-y-6">
@@ -25,8 +27,8 @@ const Footer = () => {
                             <span className="text-white hover:text-primary-blue transition-colors cursor-pointer text-wrap break-all sm:break-normal">wilhelmreyes0303@gmail.com</span>
                         </p>
                         <div className="flex gap-4 pt-2">
-                            <a href="https://github.com/WilhelmPro007" className="text-text-muted hover:text-white transition-colors">GitHub</a>
-                            <a href="https://www.linkedin.com/in/wilhelm-antonio-reyes-romero-b28993149/" className="text-text-muted hover:text-white transition-colors">LinkedIn</a>
+                            <a href={SITE_LINKS.github} target="_blank" rel="noopener noreferrer" className="text-text-muted hover:text-white transition-colors">GitHub</a>
+                            <a href={SITE_LINKS.linkedin} target="_blank" rel="noopener noreferrer" className="text-text-muted hover:text-white transition-colors">LinkedIn</a>
                         </div>
                     </div>
                 </div>

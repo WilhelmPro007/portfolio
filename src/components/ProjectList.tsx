@@ -13,7 +13,7 @@ const ProjectList = () => {
                         </h2>
                     </div>
                     <p className="text-text-muted max-w-lg text-lg leading-relaxed italic border-l-2 border-primary-blue/20 pl-6">
-                        "Arquitectura robusta enfocada en resolver problemas complejos, desde la tokenización Web3 hasta la agricultura inteligente."
+                        Arquitectura y desarrollo end-to-end para convertir procesos reales en productos digitales mantenibles.
                     </p>
                 </div>
 

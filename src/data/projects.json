@@ -1,8 +1,34 @@
 [
     {
+        "title": "TecnoMedia Studio",
+        "impact": "Plataforma que digitaliza la operación de un estudio audiovisual.",
+        "description": "Diseñé la arquitectura y desarrollé la solución fullstack de extremo a extremo: frontend con Next.js, backend con Java y Spring Boot, e implementación en VPS. La plataforma integra servicios, agenda de sesiones, portafolio y portal con galerías para clientes.",
+        "tags": [
+            "Java",
+            "Spring Boot",
+            "Next.js",
+            "VPS"
+        ],
+        "imageUrl": "/projects/tecnomediastudioLanding.webp",
+        "liveUrl": "https://tecnomediastudio.com/"
+    },
+    {
+        "title": "TecnoMedia Shop",
+        "impact": "E-commerce audiovisual con operación fullstack e infraestructura propia.",
+        "description": "Diseñé y construí la arquitectura fullstack con Next.js en el frontend y Java con Spring Boot en el backend. Digitalicé el catálogo y la operación comercial, y asumí el despliegue, dominio y operación de la plataforma en VPS.",
+        "tags": [
+            "Java",
+            "Spring Boot",
+            "Next.js",
+            "DevOps"
+        ],
+        "imageUrl": "/projects/tecnomediashopLanding.png",
+        "liveUrl": "https://tecnomediashop.net/"
+    },
+    {
         "title": "NeoArk Capital Fund",
         "impact": "Democratizando inversiones mediante la tokenización de activos.",
-        "description": "Integré Next.js y NestJS para la tokenización de activos inmobiliarios y agrícolas, facilitando el acceso a inversiones de alto rendimiento mediante tecnologías Web3.",
+        "description": "Participé en el diseño e integración de una arquitectura fullstack con Next.js y NestJS para una plataforma de tokenización de activos inmobiliarios y agrícolas, conectando la experiencia web con servicios orientados al dominio Fintech y Web3.",
         "tags": [
             "Fintech",
             "Web3",
@@ -15,7 +41,7 @@
     {
         "title": "Groveto",
         "impact": "Plataforma de reclutamiento global sin intermediarios.",
-        "description": "Diseñé APIs en .NET e integré frontend con Vite para una plataforma que elimina los costos excesivos de reclutamiento, optimizando la búsqueda de talento global.",
+        "description": "Diseñé APIs y flujos de integración entre servicios .NET y un frontend con Vite, estructurando una solución cliente-servidor para digitalizar la conexión entre talento y oportunidades globales.",
         "tags": [
             "HR Tech",
             ".NET",
@@ -27,7 +53,7 @@
     {
         "title": "Agromaps",
         "impact": "Software de análisis de suelos para optimización de cultivos.",
-        "description": "Construí un ecosistema digital con FastAPI y Flutter para el análisis de salud del suelo, obteniendo reconocimientos en hackathones nacionales y mejorando el rendimiento agrícola.",
+        "description": "Definí y construí la arquitectura de un ecosistema Agrotech con servicios FastAPI y una aplicación Flutter para capturar y analizar información de salud del suelo. La solución fue reconocida como finalista en hackathones nacionales.",
         "tags": [
             "Agrotech",
             "FastAPI",
@@ -39,7 +65,7 @@
     {
         "title": "Gnomo Studios",
         "impact": "Experiencias web de alto rendimiento para estudios creativos.",
-        "description": "Aseguré la fidelidad creativa y técnica de sitios web premium como desarrollador Frontend y QA, garantizando un rendimiento superior y alineación con estándares de diseño de alta gama.",
+        "description": "Desarrollé e integré interfaces con Vite y ejercí QA técnico sobre experiencias web premium, alineando decisiones de implementación, rendimiento y despliegue con los estándares visuales del estudio.",
         "tags": [
             "Frontend",
             "Vite",
@@ -48,18 +74,5 @@
         ],
         "imageUrl": "/projects/gnomostudioLanding.png",
         "liveUrl": "https://gnomostudio.com/"
-    },
-    {
-        "title": "TecnoMedia Shop",
-        "impact": "E-commerce fullstack con gestión integral de infraestructura.",
-        "description": "Desarrollé e implementé una tienda online completa con Next.js y NestJS, gestionando la infraestructura en VPS y dominios para una operatividad autónoma y segura.",
-        "tags": [
-            "E-commerce",
-            "Next.js",
-            "NestJS",
-            "VPS"
-        ],
-        "imageUrl": "/projects/tecnomediashopLanding.png",
-        "liveUrl": "https://tecnomediashop.net/"
     }
 ]
