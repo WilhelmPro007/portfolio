@@ -1,0 +1,84 @@
+CV DE WILHELM REYES — VERSIONES POR PERFIL
+Preparación: 18 de octubre de 2026
+
+CONTENIDO
+01 Frontend Developer
+02 Backend Developer
+03 Java Fullstack Developer
+04 Arquitectura de Software
+05 Encargado de TI en colegios
+06 Dirección de TI en colegios (objetivo profesional)
+07 Docente de Informática
+08 Docencia con dominio del inglés
+
+Los PDF están en esta carpeta. Los documentos Word están en editables/.
+Cada PDF tiene una página A4. Cada Word es editable y usa el mismo contenido,
+fuente y estructura. Word puede redistribuir líneas según las fuentes disponibles;
+el PDF es la versión con paginación comprobada para enviar.
+
+CRITERIO DE FORMATO
+Se compararon las versiones existentes: el CV general, el CV Java Fullstack,
+el documento de soluciones educativas y el CV de docencia con inglés.
+Se consultaron la guía oficial y las plantillas de Harvard MCS, que ofrecen
+tanto formato con viñetas como formato en párrafos.
+
+Se eligió la variante con viñetas: permite identificar con rapidez aportes,
+tecnologías y resultados concretos. Frente al formato en párrafos, facilita
+separar contribuciones. Frente a un CV con columnas, barras o elementos
+gráficos, mantiene una secuencia de lectura simple y texto extraíble.
+Esto facilita la lectura automatizada, sin garantizar resultados en un ATS.
+
+La adaptación conserva una columna, encabezado centrado, fuente serif,
+blanco y negro, fechas a la derecha y jerarquía consistente. No incorpora
+foto, edad, documentos de identidad, referencias ni marcas de Harvard.
+La experiencia aparece antes de la educación por su relevancia para estos
+puestos. Dentro de cada sección se prioriza cronología inversa; en los CV
+escolares se separa la experiencia educativa de la técnica complementaria.
+Una página es una decisión editorial para estas versiones enfocadas.
+
+AJUSTES DEL CONTENIDO
+- Un perfil profesional y competencias distintas para cada puesto.
+- Verbos de acción en pasado, sin pronombres personales.
+- Contribuciones concretas; se omiten porcentajes y resultados no documentados.
+- Cargo de desarrollo y funciones de arquitectura diferenciados.
+- Suéltalo identificado como producto en desarrollo y trabajo colaborativo.
+- Selección enterprise de TecnoMedia, Suéltalo, NeoArk y Groveto en backend,
+  fullstack y arquitectura. Gnomo Studios se usa como evidencia en frontend.
+- En TI escolar se destacan continuidad, sistemas, soporte y automatización
+  de notas, además del acompañamiento a docentes y estudiantes.
+- Se corrige la separación visual entre correo y enlaces del CV anterior.
+
+ALCANCE DE LOS TÍTULOS
+Los encabezados indican el perfil al que se dirige la postulación.
+En la experiencia se conservan los cargos y funciones documentados.
+Dirección de TI se presenta como objetivo profesional, no como cargo previo.
+No se atribuye gestión de equipos, presupuestos o proveedores sin evidencia.
+La versión con inglés conserva el nivel intermedio–avanzado indicado en
+los originales; no atribuye docencia de inglés, certificación docente ni C1/C2.
+Gnomo Studios no tiene fechas documentadas en el material revisado, por eso
+se incluye como proyecto adicional sin inventar un período.
+La formación universitaria y los períodos de trabajo conservan las fechas
+de los documentos fuente; no se infieren graduación ni nuevos empleos.
+
+FUENTES DE CONTENIDO
+- src/data/cv-variants.json y src/data/projects.json.
+- Curriculum vitae Wilhelm Antonio Reyes Romero.docx.
+- CV_Wilhelm_Reyes_Java_Fullstack_Software_Architect.docx.
+- CV_Wilhelm_Reyes_Soluciones_Tecnologicas_Educativas.html.
+- CV_Wilhelm_Reyes_Docente_Ingles.docx.
+
+REFERENCIAS DE FORMATO
+Harvard MCS — Harvard College Guide to Creating a Strong Resume:
+https://careerservices.fas.harvard.edu/resources/create-a-strong-resume/
+Plantilla oficial con viñetas:
+https://cdn-careerservices.fas.harvard.edu/wp-content/uploads/sites/161/2024/07/resume-bullets.pdf
+Plantilla oficial en párrafos:
+https://cdn-careerservices.fas.harvard.edu/wp-content/uploads/sites/161/2024/07/resume-paragraph.pdf
+
+MANTENIMIENTO
+fuentes/perfiles.json contiene las ocho versiones editables del contenido.
+fuentes/generar.py produce Word y PDF a partir de esos datos.
+Dependencias: Python 3, python-docx, reportlab y fuente Liberation Serif.
+Los archivos se generan directamente desde la misma fuente de contenido;
+el PDF no depende de una conversión de Word.
+Los originales de la carpeta superior se conservan sin modificaciones.

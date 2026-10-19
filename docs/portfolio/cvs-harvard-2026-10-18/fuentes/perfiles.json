@@ -1,0 +1,502 @@
+[
+  {
+    "id": "01_Frontend_Developer",
+    "title": "Frontend Developer | React · Next.js · TypeScript",
+    "summary": "Desarrollador de interfaces web con experiencia en React, Next.js, TypeScript y Vite. Desarrollo de plataformas comerciales, integración con servicios backend y participación en implementación, calidad técnica y despliegue de experiencias web.",
+    "skills": [
+      [
+        "Frontend",
+        "JavaScript, TypeScript, React, Next.js y Vite."
+      ],
+      [
+        "Integración y entrega",
+        "Consumo de APIs, integración cliente-servidor, QA técnico y despliegue en VPS."
+      ],
+      [
+        "Base complementaria",
+        "Java, Spring Boot, NestJS, bases de datos relacionales y Linux."
+      ]
+    ],
+    "sections": [
+      {
+        "heading": "EXPERIENCIA RELEVANTE",
+        "entries": [
+          {
+            "org": "Suéltalo — Fintech Web3 en desarrollo",
+            "date": "2026–Actualidad",
+            "role": "Software Architecture Contributor · Desarrollo móvil e integración",
+            "bullets": [
+              "Integró Web3Auth en Expo React Native y preparó la base Android del monorepo.",
+              "Implementó la integración de verificación de pagos Solana entre la aplicación móvil y el backend NestJS."
+            ]
+          },
+          {
+            "org": "TecnoMedia — Studio y Shop",
+            "date": "2025–Actualidad",
+            "role": "Java Fullstack Developer · Funciones de arquitectura de software",
+            "bullets": [
+              "Desarrolló interfaces con Next.js para plataformas de servicios audiovisuales y comercio electrónico.",
+              "Integró en Studio servicios, agenda de sesiones, portafolio y portal con galerías para clientes.",
+              "Construyó la experiencia web de Shop para catálogo y operación comercial, integrada con Java/Spring Boot.",
+              "Gestionó la integración, los dominios y el despliegue de ambas plataformas en VPS."
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "PROYECTO FRONTEND ADICIONAL",
+        "entries": [
+          {
+            "org": "Gnomo Studios",
+            "date": "",
+            "role": "Contribuciones en interfaces web y QA técnico",
+            "bullets": [
+              "Desarrolló e integró interfaces con Vite para experiencias web de un estudio creativo.",
+              "Realizó QA técnico y participó en decisiones de rendimiento y despliegue."
+            ]
+          }
+        ]
+      }
+    ],
+    "extra": "Dos veces finalista nacional en hackathones de innovación tecnológica con enfoque Agrotech."
+  },
+  {
+    "id": "02_Backend_Developer",
+    "title": "Backend Developer | Java · NestJS · ASP.NET Core",
+    "summary": "Desarrollador backend con experiencia en APIs, autenticación, autorización y modelado relacional para productos Fintech, Web3 y HR Tech. Implementación de servicios con Java/Spring Boot, NestJS y ASP.NET Core, e integración con aplicaciones web y móviles.",
+    "skills": [
+      [
+        "Backend",
+        "Java, Spring Boot, Node.js, NestJS, C#, ASP.NET Core 8, Python y FastAPI."
+      ],
+      [
+        "Datos",
+        "PostgreSQL, Drizzle ORM, Entity Framework Core, MySQL y SQLite."
+      ],
+      [
+        "Seguridad y operación",
+        "JWT, roles y permisos, flujos KYC, arquitectura por capas, Linux y VPS."
+      ]
+    ],
+    "sections": [
+      {
+        "heading": "EXPERIENCIA TÉCNICA SELECCIONADA",
+        "entries": [
+          {
+            "org": "Suéltalo — Fintech Web3 no custodial en desarrollo",
+            "date": "2026–Actualidad",
+            "role": "Software Architecture Contributor",
+            "bullets": [
+              "Implementó verificación de pagos Solana e integración entre la aplicación móvil y el backend NestJS.",
+              "Contribuyó a una arquitectura no custodial que mantiene claves y firmas en el dispositivo."
+            ]
+          },
+          {
+            "org": "TecnoMedia — Studio y Shop",
+            "date": "2025–Actualidad",
+            "role": "Java Fullstack Developer · Funciones de arquitectura de software",
+            "bullets": [
+              "Desarrolló servicios Java/Spring Boot e integración con Next.js para dos plataformas comerciales.",
+              "Gestionó despliegue, dominios y operación de las soluciones en VPS."
+            ]
+          },
+          {
+            "org": "NeoArk Capital Fund",
+            "date": "2025",
+            "role": "Backend Developer · Fintech y Web3",
+            "bullets": [
+              "Implementó módulos NestJS con PostgreSQL y Drizzle ORM para inversión y tokenización de activos.",
+              "Construyó autenticación JWT Web2/Web3, roles, permisos, perfiles, wallets y flujos documentales KYC.",
+              "Desarrolló búsqueda y paginación de inversionistas, recuperación de contraseña y APIs de contratos blockchain."
+            ]
+          },
+          {
+            "org": "Groveto",
+            "date": "2025",
+            "role": "Backend Developer · HR Tech",
+            "bullets": [
+              "Desarrolló APIs con ASP.NET Core 8, Entity Framework Core y PostgreSQL mediante arquitectura por capas.",
+              "Implementó controladores, servicios, repositorios, DTOs y migraciones para perfiles, experiencia y vacantes."
+            ]
+          }
+        ]
+      }
+    ],
+    "extra": "Dos veces finalista nacional en hackathones de innovación tecnológica."
+  },
+  {
+    "id": "03_Java_Fullstack_Developer",
+    "title": "Java Fullstack Developer | Spring Boot · Next.js · VPS",
+    "summary": "Desarrollador fullstack con experiencia en entrega integral de soluciones: arquitectura, backend, frontend, integración y operación en VPS. Desarrollo de plataformas comerciales y contribuciones en productos Fintech, Web3 y HR Tech.",
+    "skills": [
+      [
+        "Desarrollo web",
+        "Java, Spring Boot, TypeScript, JavaScript, React, Next.js, Node.js y NestJS."
+      ],
+      [
+        "Datos y seguridad",
+        "PostgreSQL, MySQL, Drizzle ORM, Entity Framework Core, JWT y roles y permisos."
+      ],
+      [
+        "Entrega y otras plataformas",
+        "Linux, VPS, dominios, ASP.NET Core 8 y Expo React Native."
+      ]
+    ],
+    "sections": [
+      {
+        "heading": "EXPERIENCIA TÉCNICA SELECCIONADA",
+        "entries": [
+          {
+            "org": "Suéltalo — Fintech Web3 no custodial en desarrollo",
+            "date": "2026–Actualidad",
+            "role": "Software Architecture Contributor",
+            "bullets": [
+              "Integró Web3Auth en Expo React Native y preparó la base Android del monorepo.",
+              "Implementó verificación de pagos Solana y su integración con el backend NestJS, manteniendo claves y firmas en el dispositivo."
+            ]
+          },
+          {
+            "org": "TecnoMedia — Studio y Shop",
+            "date": "2025–Actualidad",
+            "role": "Java Fullstack Developer · Funciones de arquitectura de software",
+            "bullets": [
+              "Diseñó y desarrolló dos soluciones con Next.js, Java/Spring Boot y despliegue en VPS.",
+              "Digitalizó en Studio servicios, agenda de sesiones, portafolio y portal con galerías para clientes.",
+              "Construyó en Shop la integración para catálogo y operación comercial de equipos audiovisuales.",
+              "Gestionó arquitectura, implementación, integración, dominios y operación de infraestructura."
+            ]
+          },
+          {
+            "org": "NeoArk Capital Fund",
+            "date": "2025",
+            "role": "Backend Developer · Fintech y Web3",
+            "bullets": [
+              "Implementó módulos NestJS con PostgreSQL y Drizzle ORM, autenticación JWT, roles y flujos KYC.",
+              "Desarrolló APIs para inversionistas y contratos blockchain con búsqueda, paginación y trazabilidad."
+            ]
+          },
+          {
+            "org": "Groveto",
+            "date": "2025",
+            "role": "Backend Developer · HR Tech",
+            "bullets": [
+              "Desarrolló APIs con ASP.NET Core 8, Entity Framework Core y PostgreSQL para perfiles, experiencia y vacantes."
+            ]
+          }
+        ]
+      }
+    ],
+    "extra": "Dos veces finalista nacional en hackathones de innovación tecnológica."
+  },
+  {
+    "id": "04_Arquitectura_de_Software",
+    "title": "Arquitectura de Software | Desarrollo Fullstack e Integración",
+    "summary": "Desarrollador fullstack con funciones de arquitectura de software en plataformas comerciales y contribuciones a una solución Fintech no custodial. Experiencia conectando decisiones de backend, frontend, seguridad y despliegue con necesidades operativas del producto.",
+    "skills": [
+      [
+        "Arquitectura e integración",
+        "Diseño por capas, APIs, integración web y móvil, sistemas Web2/Web3 y automatización."
+      ],
+      [
+        "Implementación",
+        "Java/Spring Boot, NestJS, ASP.NET Core 8, Next.js y Expo React Native."
+      ],
+      [
+        "Datos, seguridad y operación",
+        "PostgreSQL, JWT, roles y permisos, flujos KYC, Linux, VPS y dominios."
+      ]
+    ],
+    "sections": [
+      {
+        "heading": "EXPERIENCIA EN ARQUITECTURA Y DESARROLLO",
+        "entries": [
+          {
+            "org": "Suéltalo — Fintech Web3 no custodial en desarrollo",
+            "date": "2026–Actualidad",
+            "role": "Software Architecture Contributor",
+            "bullets": [
+              "Contribuyó a una arquitectura colaborativa con identidades Solana/Stellar, cobros y webhooks protegidos.",
+              "Aplicó una frontera no custodial que mantiene claves y firmas en el dispositivo y limita el backend a orquestación.",
+              "Integró Web3Auth en Expo React Native y verificación de pagos Solana con servicios NestJS."
+            ]
+          },
+          {
+            "org": "TecnoMedia — Studio y Shop",
+            "date": "2025–Actualidad",
+            "role": "Java Fullstack Developer · Funciones de arquitectura de software",
+            "bullets": [
+              "Diseñó e implementó dos plataformas con frontend Next.js, backend Java/Spring Boot y operación en VPS.",
+              "Estructuró soluciones para servicios, agenda y galerías de clientes en Studio, y catálogo y operación comercial en Shop.",
+              "Gestionó la entrega desde arquitectura e integración hasta dominios y despliegue."
+            ]
+          },
+          {
+            "org": "NeoArk Capital Fund",
+            "date": "2025",
+            "role": "Backend Developer · Fintech y Web3",
+            "bullets": [
+              "Implementó módulos NestJS y PostgreSQL para autenticación Web2/Web3, permisos, KYC e inversión.",
+              "Desarrolló APIs de contratos blockchain y trazabilidad dentro de una plataforma colaborativa."
+            ]
+          },
+          {
+            "org": "Groveto",
+            "date": "2025",
+            "role": "Backend Developer · HR Tech",
+            "bullets": [
+              "Implementó APIs por capas con controladores, servicios, repositorios y migraciones en ASP.NET Core 8."
+            ]
+          }
+        ]
+      }
+    ],
+    "extra": "Dos veces finalista nacional en hackathones de innovación tecnológica."
+  },
+  {
+    "id": "05_Encargado_TI_Colegios",
+    "title": "Encargado de TI Escolar | Sistemas · Soporte · Automatización",
+    "summary": "Profesional en formación de Ingeniería de Sistemas con experiencia en soporte tecnológico, administración de sistemas y formación informática en colegios. Desarrollo de soluciones para la gestión académica y acompañamiento a docentes, estudiantes y usuarios de plataformas educativas.",
+    "skills": [
+      [
+        "Operación escolar",
+        "Soporte de hardware y software, plataformas educativas, laboratorios y atención de incidencias."
+      ],
+      [
+        "Gestión académica",
+        "Google Workspace, automatización de notas, hojas de cálculo, formularios y colaboración."
+      ],
+      [
+        "Sistemas y desarrollo",
+        "Administración de sistemas, Linux, VPS, dominios, Java/Spring Boot y Next.js."
+      ]
+    ],
+    "sections": [
+      {
+        "heading": "EXPERIENCIA EN INSTITUCIONES EDUCATIVAS",
+        "entries": [
+          {
+            "org": "Colegio Chino Nicaragüense",
+            "date": "2023–2024",
+            "role": "Docente de Informática y Administrador de Sistemas",
+            "bullets": [
+              "Administró sistemas y brindó soporte de hardware, software y plataformas para la continuidad académica.",
+              "Diseñó y construyó un sistema automatizado de notas con Google Workspace.",
+              "Centralizó el registro y procesamiento de calificaciones en una herramienta colaborativa.",
+              "Acompañó a docentes y estudiantes en el uso de equipos, software y herramientas educativas."
+            ]
+          },
+          {
+            "org": "ELI American Nicaraguan School",
+            "date": "2016–2020",
+            "role": "Soporte Técnico e Informática · Facilitador de Laboratorio",
+            "bullets": [
+              "Resolvió incidencias de hardware, software y plataformas educativas para usuarios académicos.",
+              "Facilitó el laboratorio de computación y apoyó la administración básica de sistemas.",
+              "Brindó asistencia tecnológica en un entorno académico bilingüe."
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "EXPERIENCIA TÉCNICA COMPLEMENTARIA",
+        "entries": [
+          {
+            "org": "TecnoMedia — Studio y Shop",
+            "date": "2025–Actualidad",
+            "role": "Java Fullstack Developer · Funciones de arquitectura de software",
+            "bullets": [
+              "Desarrolló plataformas con Next.js y Java/Spring Boot para digitalizar servicios y operación comercial.",
+              "Gestionó integración, dominios, despliegue y operación en VPS."
+            ]
+          }
+        ]
+      }
+    ],
+    "extra": "Participación en el III Foro Tecnológico en Ingeniería de Sistemas de la UNI; dos veces finalista nacional en hackathones."
+  },
+  {
+    "id": "06_Direccion_TI_Colegios",
+    "title": "Objetivo profesional: Dirección de TI en Instituciones Educativas",
+    "summary": "Profesional en formación de Ingeniería de Sistemas con trayectoria en tecnología escolar y entrega integral de software. Experiencia en continuidad operativa, soporte a usuarios, administración de sistemas y automatización académica, con interés en asumir responsabilidades de dirección de TI en colegios.",
+    "skills": [
+      [
+        "Tecnología institucional",
+        "Continuidad operativa, administración de sistemas, soporte escolar y plataformas educativas."
+      ],
+      [
+        "Digitalización",
+        "Automatización académica con Google Workspace, centralización de información y apoyo a la adopción."
+      ],
+      [
+        "Entrega técnica",
+        "Arquitectura de soluciones, integración, desarrollo fullstack, Linux, VPS y dominios."
+      ]
+    ],
+    "sections": [
+      {
+        "heading": "EXPERIENCIA EDUCATIVA Y DIGITALIZACIÓN",
+        "entries": [
+          {
+            "org": "Colegio Chino Nicaragüense",
+            "date": "2023–2024",
+            "role": "Docente de Informática y Administrador de Sistemas",
+            "bullets": [
+              "Transformó el registro manual de calificaciones en un sistema automatizado con Google Workspace.",
+              "Organizó el flujo de registro y procesamiento de notas para apoyar el trabajo docente y administrativo.",
+              "Administró sistemas y brindó soporte tecnológico para la continuidad de las actividades académicas.",
+              "Acompañó a docentes y estudiantes en la adopción y uso de herramientas digitales."
+            ]
+          },
+          {
+            "org": "ELI American Nicaraguan School",
+            "date": "2016–2020",
+            "role": "Soporte Técnico e Informática · Facilitador de Laboratorio",
+            "bullets": [
+              "Atendió incidencias de hardware, software y plataformas educativas con orientación al servicio.",
+              "Facilitó el laboratorio de computación y apoyó la administración básica de sistemas."
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "EXPERIENCIA EN ENTREGA DE SOLUCIONES",
+        "entries": [
+          {
+            "org": "TecnoMedia — Studio y Shop",
+            "date": "2025–Actualidad",
+            "role": "Java Fullstack Developer · Funciones de arquitectura de software",
+            "bullets": [
+              "Gestionó el ciclo técnico de dos plataformas: arquitectura, desarrollo, integración y operación en VPS.",
+              "Digitalizó servicios, agenda, galerías de clientes, catálogo y operación comercial con Next.js y Java/Spring Boot."
+            ]
+          }
+        ]
+      }
+    ],
+    "extra": "Participación en el III Foro Tecnológico en Ingeniería de Sistemas de la UNI; dos veces finalista nacional en hackathones."
+  },
+  {
+    "id": "07_Docente_Informatica",
+    "title": "Docente de Informática | Tecnología Educativa",
+    "summary": "Docente con experiencia en formación informática, facilitación de laboratorios y acompañamiento a estudiantes y docentes. Formación en Ingeniería de Sistemas y experiencia práctica en herramientas digitales, soporte y automatización de procesos académicos.",
+    "skills": [
+      [
+        "Docencia",
+        "Formación informática, explicación de conceptos técnicos y aprendizaje práctico en laboratorio."
+      ],
+      [
+        "Tecnología educativa",
+        "Google Workspace, plataformas educativas, herramientas colaborativas y automatización académica."
+      ],
+      [
+        "Apoyo técnico",
+        "Hardware, software, administración de sistemas y desarrollo de soluciones web."
+      ]
+    ],
+    "sections": [
+      {
+        "heading": "EXPERIENCIA EDUCATIVA",
+        "entries": [
+          {
+            "org": "Colegio Chino Nicaragüense",
+            "date": "2023–2024",
+            "role": "Docente de Informática y Administrador de Sistemas",
+            "bullets": [
+              "Impartió formación informática y facilitó el aprendizaje práctico en el laboratorio de computación.",
+              "Orientó a estudiantes y docentes en el uso de equipos, software y plataformas educativas.",
+              "Desarrolló un sistema automatizado de notas con Google Workspace para apoyar la gestión académica.",
+              "Brindó soporte tecnológico y administró sistemas para la continuidad de las actividades escolares."
+            ]
+          },
+          {
+            "org": "ELI American Nicaraguan School",
+            "date": "2016–2020",
+            "role": "Soporte Técnico e Informática · Facilitador de Laboratorio",
+            "bullets": [
+              "Facilitó el laboratorio de computación y apoyó a usuarios académicos en sus actividades.",
+              "Gestionó plataformas educativas y brindó asistencia de hardware, software y sistemas.",
+              "Resolvió incidencias tecnológicas en un entorno académico bilingüe."
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "EXPERIENCIA TÉCNICA COMPLEMENTARIA",
+        "entries": [
+          {
+            "org": "TecnoMedia — Studio y Shop",
+            "date": "2025–Actualidad",
+            "role": "Java Fullstack Developer · Funciones de arquitectura de software",
+            "bullets": [
+              "Desarrolló plataformas con Next.js y Java/Spring Boot para servicios y comercio electrónico.",
+              "Integró aplicaciones y gestionó su despliegue en VPS, con experiencia práctica aplicable a formación informática."
+            ]
+          }
+        ]
+      }
+    ],
+    "extra": "Dos veces finalista nacional en hackathones de innovación tecnológica; participación en el III Foro Tecnológico de la UNI."
+  },
+  {
+    "id": "08_Docencia_Dominio_Ingles",
+    "title": "Docente con Dominio del Inglés | Tecnología Educativa",
+    "summary": "Docente con experiencia en formación informática y facilitación de laboratorios, y dominio intermedio–avanzado del inglés. Trayectoria en un entorno académico bilingüe y formación en Ingeniería de Sistemas para integrar recursos tecnológicos en actividades educativas.",
+    "skills": [
+      [
+        "Formación y acompañamiento",
+        "Explicación de contenidos informáticos, facilitación de laboratorio y apoyo a estudiantes."
+      ],
+      [
+        "Herramientas educativas",
+        "Plataformas digitales, Google Workspace y recursos colaborativos."
+      ],
+      [
+        "Comunicación y soporte",
+        "Atención a usuarios académicos, orientación práctica y resolución de incidencias."
+      ]
+    ],
+    "sections": [
+      {
+        "heading": "EXPERIENCIA EDUCATIVA",
+        "entries": [
+          {
+            "org": "Colegio Chino Nicaragüense",
+            "date": "2023–2024",
+            "role": "Docente de Informática y Administrador de Sistemas",
+            "bullets": [
+              "Impartió formación informática y acompañó el aprendizaje práctico en el laboratorio de computación.",
+              "Orientó a estudiantes en el uso de equipos, software y plataformas educativas.",
+              "Creó un sistema automatizado de notas con Google Workspace para apoyar el trabajo docente.",
+              "Administró sistemas y brindó soporte para la continuidad de las actividades académicas."
+            ]
+          },
+          {
+            "org": "ELI American Nicaraguan School",
+            "date": "2016–2020",
+            "role": "Soporte Técnico e Informática · Facilitador de Laboratorio",
+            "bullets": [
+              "Facilitó el laboratorio de computación y apoyó a estudiantes y usuarios académicos.",
+              "Gestionó plataformas educativas y brindó asistencia de hardware, software y sistemas.",
+              "Resolvió incidencias y acompañó actividades tecnológicas en un entorno académico bilingüe."
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "EXPERIENCIA TÉCNICA COMPLEMENTARIA",
+        "entries": [
+          {
+            "org": "TecnoMedia — Studio y Shop",
+            "date": "2025–Actualidad",
+            "role": "Java Fullstack Developer · Funciones de arquitectura de software",
+            "bullets": [
+              "Desarrolló soluciones web con Next.js y Java/Spring Boot para digitalizar servicios y operación comercial.",
+              "Gestionó integración y despliegue en VPS, como base práctica para el uso de herramientas digitales."
+            ]
+          }
+        ]
+      }
+    ],
+    "extra": "Formación en inglés en ELI American Nicaraguan School; participación en el III Foro Tecnológico de la UNI."
+  }
+]

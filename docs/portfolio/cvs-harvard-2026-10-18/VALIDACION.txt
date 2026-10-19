@@ -1,0 +1,15 @@
+VALIDACIÓN DE CV — 18 de octubre de 2026
+
+01_Frontend_Developer: PDF A4, 1 página; texto completo; DOCX válido; 3 enlaces por formato; sin desbordes.
+02_Backend_Developer: PDF A4, 1 página; texto completo; DOCX válido; 3 enlaces por formato; sin desbordes.
+03_Java_Fullstack_Developer: PDF A4, 1 página; texto completo; DOCX válido; 3 enlaces por formato; sin desbordes.
+04_Arquitectura_de_Software: PDF A4, 1 página; texto completo; DOCX válido; 3 enlaces por formato; sin desbordes.
+05_Encargado_TI_Colegios: PDF A4, 1 página; texto completo; DOCX válido; 3 enlaces por formato; sin desbordes.
+06_Direccion_TI_Colegios: PDF A4, 1 página; texto completo; DOCX válido; 3 enlaces por formato; sin desbordes.
+07_Docente_Informatica: PDF A4, 1 página; texto completo; DOCX válido; 3 enlaces por formato; sin desbordes.
+08_Docencia_Dominio_Ingles: PDF A4, 1 página; texto completo; DOCX válido; 3 enlaces por formato; sin desbordes.
+
+Ocho PDF y ocho DOCX verificados.
+La paginación de los PDF está comprobada. Los DOCX se validaron estructuralmente y por contenido.
+No se realizó conversión ni renderizado de Word con Microsoft Word o LibreOffice.
+Revisión visual adicional: composición de las ocho páginas PDF.
