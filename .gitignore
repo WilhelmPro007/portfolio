@@ -24,10 +24,10 @@
 .DS_Store
 *.pem
 
-# Private identity, education, and CV source files (never publish)
-/docs/portfolio/
-/docs
-/openspec
+# # Private identity, education, and CV source files (never publish)
+# /docs/portfolio/
+# /docs
+# /openspec
 
 # debug
 npm-debug.log*

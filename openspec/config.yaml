@@ -1,0 +1,24 @@
+schema: spec-driven
+
+context: |
+  Project: Spanish-language professional portfolio for Wilhelm Reyes.
+  Stack: Next.js 16 App Router, React 19, TypeScript strict mode, Tailwind CSS 4, GSAP.
+  Canonical project documentation lives in docs/. Start with docs/README.md.
+  docs/product.md defines product intent and scope; docs/architecture.md defines the
+  technical baseline; docs/quality-roadmap.md records verified risks and priorities.
+  Keep docs and implementation aligned in every completed change. Never read, move,
+  publish, or commit docs/portfolio/: it contains private identity and credential files.
+  UI content and accessibility labels are written in Spanish. Preserve a static-first,
+  dependency-light architecture unless a proposal justifies changing it.
+
+rules:
+  proposal:
+    - Cite the canonical docs affected by the change
+    - Include explicit non-goals and measurable acceptance criteria
+    - Call out accessibility, performance, privacy, and SEO impact
+  specs:
+    - Use RFC 2119 language for normative requirements
+    - Keep requirements externally observable and scenarios testable
+  tasks:
+    - Include documentation updates when behavior or architecture changes
+    - End with npm run lint and npm run build
