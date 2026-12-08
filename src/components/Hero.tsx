@@ -41,7 +41,7 @@ const Hero = ({ isLoading }: { isLoading?: boolean }) => {
             <div aria-hidden className="pointer-events-none absolute right-[6%] top-[12%] -z-10 hidden h-24 w-24 bg-p3-blue/10 p3-slab md:block" />
             <div aria-hidden className="pointer-events-none absolute bottom-[8%] right-[14%] -z-10 hidden h-16 w-16 bg-p3-violet/20 p3-slab-tl md:block" />
 
-            <div className="mx-auto flex w-full max-w-7xl flex-col items-start justify-center">
+            <div className="mx-auto flex w-full max-w-7xl flex-col items-start justify-center lg:grid lg:grid-cols-[minmax(0,1fr)_420px] lg:items-center lg:gap-12">
                 <div className="max-w-4xl space-y-6">
                     {/* Sticker label */}
                     <span
@@ -88,6 +88,19 @@ const Hero = ({ isLoading }: { isLoading?: boolean }) => {
                         >
                             <span>Descargar CV</span>
                         </a>
+                    </div>
+                </div>
+
+                {/* Shard 3D — decorativo, CSS puro */}
+                <div aria-hidden className="p3-shard-stage relative hidden h-[460px] w-full lg:block">
+                    <div className="p3-shard-ring" />
+                    <div className="p3-shard">
+                        <div className="p3-shard__face p3-shard__face--f p3-shard__face--lit" />
+                        <div className="p3-shard__face p3-shard__face--b" />
+                        <div className="p3-shard__face p3-shard__face--r" />
+                        <div className="p3-shard__face p3-shard__face--l p3-shard__face--lit" />
+                        <div className="p3-shard__face p3-shard__face--t" />
+                        <div className="p3-shard__face p3-shard__face--d" />
                     </div>
                 </div>
             </div>
