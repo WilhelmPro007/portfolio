@@ -364,3 +364,98 @@ body {
     transform: rotateX(-18deg) rotateY(28deg);
   }
 }
+
+/* Arquitectura animada del hero — datos reales del sistema construido.
+   SVG + CSS. Sin JavaScript nuevo, sin renderer 3D. */
+.p3-arch {
+  position: relative;
+  width: 100%;
+  max-width: 460px;
+  margin-inline: auto;
+}
+
+.p3-arch svg { display: block; width: 100%; height: auto; overflow: visible; }
+
+.p3-arch__node rect.p3-arch__box {
+  fill: var(--p3-panel);
+  stroke: var(--p3-blue);
+  stroke-width: 1.5;
+}
+
+.p3-arch__node--accent rect.p3-arch__box { stroke: var(--p3-violet-light); }
+
+.p3-arch__front {
+  stroke: var(--p3-violet-light);
+  stroke-width: 1.5;
+  stroke-dasharray: 8 7;
+  opacity: 0.65;
+  animation: p3-arch-fade 3.2s ease-in-out infinite;
+}
+
+@keyframes p3-arch-fade {
+  0%, 100% { opacity: 0.35; }
+  50% { opacity: 0.85; }
+}
+
+/* líneas de datos */
+.p3-arch__link {
+  stroke: var(--p3-blue);
+  stroke-width: 1.5;
+  fill: none;
+  opacity: 0.45;
+}
+
+.p3-arch__link--violet { stroke: var(--p3-violet-light); }
+
+/* paquete que viaja por cada enlace */
+.p3-arch__packet {
+  fill: var(--p3-blue);
+  animation: p3-arch-travel 3.6s cubic-bezier(0.45, 0, 0.55, 1) infinite;
+}
+
+.p3-arch__packet--violet { fill: var(--p3-violet-light); }
+.p3-arch__packet--2 { animation-delay: 1.2s; }
+.p3-arch__packet--3 { animation-delay: 2.4s; }
+
+@keyframes p3-arch-travel {
+  0% { opacity: 0; transform: translateX(0) translateY(0); }
+  12% { opacity: 1; }
+  88% { opacity: 1; }
+  100% { opacity: 0; transform: translateX(var(--dx, 120px)) translateY(var(--dy, 0px)); }
+}
+
+.p3-arch__label {
+  font-family: var(--font-body, 'Outfit'), sans-serif;
+  font-weight: 800;
+  font-size: 11px;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  fill: #fff;
+}
+
+.p3-arch__sub {
+  font-family: var(--font-body, 'Outfit'), sans-serif;
+  font-weight: 500;
+  font-size: 9.5px;
+  letter-spacing: 0.06em;
+  fill: var(--text-muted);
+}
+
+.p3-arch__note {
+  font-family: var(--font-body, 'Outfit'), sans-serif;
+  font-weight: 800;
+  font-size: 8.5px;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  fill: var(--p3-violet-light);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .p3-arch__packet { animation: none; opacity: 1; transform: translate(50%, 40%); }
+  .p3-arch__front { animation: none; opacity: 0.6; }
+}
+
+/* en pantallas medianas el hero crece y el diagrama debe caber */
+@media (max-width: 1279px) {
+  .p3-arch { max-width: 400px; }
+}

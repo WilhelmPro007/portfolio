@@ -4,6 +4,7 @@ import { useGSAP } from '@gsap/react';
 import gsap from 'gsap';
 import { useRef } from 'react';
 import { SITE_LINKS } from '@/data/site';
+import ArchDiagram from '@/components/ArchDiagram';
 
 const Hero = ({ isLoading }: { isLoading?: boolean }) => {
     const containerRef = useRef(null);
@@ -91,17 +92,9 @@ const Hero = ({ isLoading }: { isLoading?: boolean }) => {
                     </div>
                 </div>
 
-                {/* Shard 3D — decorativo, CSS puro */}
-                <div aria-hidden className="p3-shard-stage relative hidden h-[460px] w-full lg:block">
-                    <div className="p3-shard-ring" />
-                    <div className="p3-shard">
-                        <div className="p3-shard__face p3-shard__face--f p3-shard__face--lit" />
-                        <div className="p3-shard__face p3-shard__face--b" />
-                        <div className="p3-shard__face p3-shard__face--r" />
-                        <div className="p3-shard__face p3-shard__face--l p3-shard__face--lit" />
-                        <div className="p3-shard__face p3-shard__face--t" />
-                        <div className="p3-shard__face p3-shard__face--d" />
-                    </div>
+                {/* Diagrama de arquitectura — datos reales del sistema */}
+                <div className="hidden lg:block">
+                    <ArchDiagram />
                 </div>
             </div>
 

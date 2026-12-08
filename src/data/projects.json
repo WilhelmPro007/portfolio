@@ -1,78 +1,66 @@
 [
-    {
-        "title": "TecnoMedia Studio",
-        "impact": "Plataforma que digitaliza la operación de un estudio audiovisual.",
-        "description": "Diseñé la arquitectura y desarrollé la solución fullstack de extremo a extremo: frontend con Next.js, backend con Java y Spring Boot, e implementación en VPS. La plataforma integra servicios, agenda de sesiones, portafolio y portal con galerías para clientes.",
-        "tags": [
-            "Java",
-            "Spring Boot",
-            "Next.js",
-            "VPS"
-        ],
-        "imageUrl": "/projects/tecnomediastudioLanding.webp",
-        "liveUrl": "https://tecnomediastudio.com/"
-    },
-    {
-        "title": "TecnoMedia Shop",
-        "impact": "E-commerce audiovisual con operación fullstack e infraestructura propia.",
-        "description": "Diseñé y construí la arquitectura fullstack con Next.js en el frontend y Java con Spring Boot en el backend. Digitalicé el catálogo y la operación comercial, y asumí el despliegue, dominio y operación de la plataforma en VPS.",
-        "tags": [
-            "Java",
-            "Spring Boot",
-            "Next.js",
-            "DevOps"
-        ],
-        "imageUrl": "/projects/tecnomediashopLanding.png",
-        "liveUrl": "https://tecnomediashop.net/"
-    },
-    {
-        "title": "NeoArk Capital Fund",
-        "impact": "Democratizando inversiones mediante la tokenización de activos.",
-        "description": "Participé en el diseño e integración de una arquitectura fullstack con Next.js y NestJS para una plataforma de tokenización de activos inmobiliarios y agrícolas, conectando la experiencia web con servicios orientados al dominio Fintech y Web3.",
-        "tags": [
-            "Fintech",
-            "Web3",
-            "Next.js",
-            "NestJS"
-        ],
-        "imageUrl": "/projects/neoarkcapitalLanding.png",
-        "liveUrl": "https://www.neoarkcapital.io/"
-    },
-    {
-        "title": "Groveto",
-        "impact": "Plataforma de reclutamiento global sin intermediarios.",
-        "description": "Diseñé APIs y flujos de integración entre servicios .NET y un frontend con Vite, estructurando una solución cliente-servidor para digitalizar la conexión entre talento y oportunidades globales.",
-        "tags": [
-            "HR Tech",
-            ".NET",
-            "Vite",
-            "API Design"
-        ],
-        "imageUrl": "/projects/grovetoLanding.png"
-    },
-    {
-        "title": "Agromaps",
-        "impact": "Software de análisis de suelos para optimización de cultivos.",
-        "description": "Definí y construí la arquitectura de un ecosistema Agrotech con servicios FastAPI y una aplicación Flutter para capturar y analizar información de salud del suelo. La solución fue reconocida como finalista en hackathones nacionales.",
-        "tags": [
-            "Agrotech",
-            "FastAPI",
-            "Flutter",
-            "DevOps"
-        ],
-        "imageUrl": "/projects/agromapsLanding.png"
-    },
-    {
-        "title": "Gnomo Studios",
-        "impact": "Experiencias web de alto rendimiento para estudios creativos.",
-        "description": "Desarrollé e integré interfaces con Vite y ejercí QA técnico sobre experiencias web premium, alineando decisiones de implementación, rendimiento y despliegue con los estándares visuales del estudio.",
-        "tags": [
-            "Frontend",
-            "Vite",
-            "QA",
-            "Deployment"
-        ],
-        "imageUrl": "/projects/gnomostudioLanding.png",
-        "liveUrl": "https://gnomostudio.com/"
-    }
+  {
+    "title": "Billetera no custodial",
+    "impact": "Capa de pagos de una billetera para remesas en LATAM, donde las llaves del usuario nunca salen de su dispositivo.",
+    "description": "Trabajo sobre el ciclo de vida de pagos de una billetera cripto no custodial: app móvil en Expo/React Native, API NestJS como orquestador y Postgres para metadatos. Diseñé el cercado contra autorizaciones de pago duplicadas, la recuperación atómica de envíos a medio camino, el reintento idempotente de evidencia de pago y la verificación en Solana. Cliente bajo acuerdo de confidencialidad: se describe la arquitectura, no el producto.",
+    "tags": [
+      "NestJS",
+      "React Native",
+      "Solana",
+      "Idempotencia"
+    ],
+    "imageUrl": "/projects/caso-billetera.png"
+  },
+  {
+    "title": "Solecito Crochet",
+    "impact": "Tienda propia para un taller de crochet: catálogo, pedidos personalizados y administración sin depender de un marketplace.",
+    "description": "Construí la plataforma completa y la opero en un VPS propio: storefront en Next.js 16 con React 19 y Tailwind 4, API en NestJS y Postgres con siete tablas (productos, categorías, imágenes, tenants y usuarios), almacenamiento de imágenes en MinIO, caché en Redis y despliegue en contenedores detrás de Caddy. El catálogo trabaja con datos reales del taller y el panel permite administrar el contenido sin tocar código.",
+    "tags": [
+      "Next.js",
+      "NestJS",
+      "PostgreSQL",
+      "Docker"
+    ],
+    "imageUrl": "/projects/solecito-crochet.png",
+    "liveUrl": "https://solecitocrochet.com/"
+  },
+  {
+    "title": "TecnoMedia Studio",
+    "impact": "Plataforma que digitaliza la operación de un estudio audiovisual.",
+    "description": "Diseñé la arquitectura y desarrollé la solución fullstack de extremo a extremo: frontend con Next.js, backend con Java y Spring Boot, e implementación en VPS. La plataforma integra servicios, agenda de sesiones, portafolio y portal con galerías para clientes.",
+    "tags": [
+      "Java",
+      "Spring Boot",
+      "Next.js",
+      "VPS"
+    ],
+    "imageUrl": "/projects/tecnomediastudioLanding.webp",
+    "liveUrl": "https://tecnomediastudio.com/"
+  },
+  {
+    "title": "TecnoMedia Shop",
+    "impact": "E-commerce audiovisual con operación fullstack e infraestructura propia.",
+    "description": "Diseñé y construí la arquitectura fullstack con Next.js en el frontend y Java con Spring Boot en el backend. Digitalicé el catálogo y la operación comercial, y asumí el despliegue, dominio y operación de la plataforma en VPS.",
+    "tags": [
+      "Java",
+      "Spring Boot",
+      "Next.js",
+      "DevOps"
+    ],
+    "imageUrl": "/projects/tecnomediashopLanding.png",
+    "liveUrl": "https://tecnomediashop.net/"
+  },
+  {
+    "title": "NeoArk Capital Fund",
+    "impact": "Democratizando inversiones mediante la tokenización de activos.",
+    "description": "Participé en el diseño e integración de una arquitectura fullstack con Next.js y NestJS para una plataforma de tokenización de activos inmobiliarios y agrícolas, conectando la experiencia web con servicios orientados al dominio Fintech y Web3.",
+    "tags": [
+      "Fintech",
+      "Web3",
+      "Next.js",
+      "NestJS"
+    ],
+    "imageUrl": "/projects/neoarkcapitalLanding.png",
+    "liveUrl": "https://www.neoarkcapital.io/"
+  }
 ]
