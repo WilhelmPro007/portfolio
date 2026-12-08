@@ -1,3 +1,4 @@
+import Link from "next/link";
 import ProjectCard from "./ProjectCard";
 import PROJECTS from "@/data/projects.json";
 
@@ -25,9 +26,15 @@ const ProjectList = () => {
                 </div>
 
                 <div className="grid grid-cols-1 md:grid-cols-2 gap-12 lg:gap-16">
-                    {PROJECTS.map((project, index) => (
+                    {PROJECTS.slice(0, 2).map((project, index) => (
                         <ProjectCard key={index} project={project} />
                     ))}
+                </div>
+
+                <div className="mt-16 flex justify-center">
+                    <Link href="/proyectos" className="p3-btn">
+                        <span>Ver todos los proyectos</span>
+                    </Link>
                 </div>
 
                 <div className="mt-24 text-center">
