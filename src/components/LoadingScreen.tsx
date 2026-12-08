@@ -84,7 +84,7 @@ const LoadingScreen = ({ onComplete }: { onComplete: () => void }) => {
                 </div>
 
                 {/* Acid-yellow bar */}
-                <div ref={barRef} className="h-2 w-24 bg-p3-yellow sm:w-40" />
+                <div ref={barRef} className="h-2 w-24 bg-p3-violet-light sm:w-40" />
 
                 <div
                     ref={textRef}

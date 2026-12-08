@@ -9,7 +9,7 @@ const About = () => {
             <div className="relative z-10 mx-auto grid max-w-7xl grid-cols-1 items-center gap-24 lg:grid-cols-2">
                 <div className="space-y-10 text-left">
                     <div className="space-y-4">
-                        <span className="flex items-center gap-3 text-xs font-bold uppercase tracking-[0.4em] text-p3-yellow">
+                        <span className="flex items-center gap-3 text-xs font-bold uppercase tracking-[0.4em] text-p3-violet-light">
                             <span aria-hidden className="p3-tick"></span>
                             La Base Técnica
                         </span>
@@ -39,9 +39,9 @@ const About = () => {
                             <p className="text-xs font-bold uppercase tracking-widest text-text-muted">Spring Boot Backend</p>
                         </div>
                     </div>
-                    <div className="group relative transition-[filter] duration-300 hover:drop-shadow-[8px_8px_0_var(--p3-yellow)]">
+                    <div className="group relative transition-[filter] duration-300 hover:drop-shadow-[8px_8px_0_var(--p3-violet)]">
                         <div className="p3-card h-full p-10">
-                            <span aria-hidden className="mb-4 block h-1 w-10 bg-p3-yellow"></span>
+                            <span aria-hidden className="mb-4 block h-1 w-10 bg-p3-violet-light"></span>
                             <h4 className="mb-2 text-3xl uppercase italic leading-[0.9] tracking-[-0.02em] text-white" style={{ fontFamily: 'var(--font-display)' }}>ARCHITECT</h4>
                             <p className="text-xs font-bold uppercase tracking-widest text-text-muted">Diseño de Soluciones</p>
                         </div>
@@ -53,9 +53,9 @@ const About = () => {
                             <p className="text-xs font-bold uppercase tracking-widest text-text-muted">Procesos Digitales</p>
                         </div>
                     </div>
-                    <div className="group relative transition-[filter] duration-300 hover:drop-shadow-[8px_8px_0_var(--p3-yellow)]">
+                    <div className="group relative transition-[filter] duration-300 hover:drop-shadow-[8px_8px_0_var(--p3-violet)]">
                         <div className="p3-card h-full p-10">
-                            <span aria-hidden className="mb-4 block h-1 w-10 bg-p3-yellow"></span>
+                            <span aria-hidden className="mb-4 block h-1 w-10 bg-p3-violet-light"></span>
                             <h4 className="mb-2 text-3xl uppercase italic leading-[0.9] tracking-[-0.02em] text-white" style={{ fontFamily: 'var(--font-display)' }}>DEVOPS</h4>
                             <p className="text-xs font-bold uppercase tracking-widest text-text-muted">Despliegue en VPS</p>
                         </div>

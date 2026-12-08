@@ -6,7 +6,8 @@
   --p3-panel: #101018;
   --p3-blue: #00A3FF;
   --p3-blue-deep: #0068B8;
-  --p3-yellow: #FFE500;
+  --p3-violet: #6A0DAD;        /* EVA-01 profundo: solo rellenos */
+  --p3-violet-light: #A855F7;  /* violeta legible: texto, filetes, marcas */
   --p3-magenta: #FF2E88;
   --p3-paper: #F4F2EC;
   --p3-line: rgba(255, 255, 255, 0.14);
@@ -37,7 +38,8 @@
   --color-p3-panel: var(--p3-panel);
   --color-p3-blue: var(--p3-blue);
   --color-p3-blue-deep: var(--p3-blue-deep);
-  --color-p3-yellow: var(--p3-yellow);
+  --color-p3-violet: var(--p3-violet);
+  --color-p3-violet-light: var(--p3-violet-light);
   --color-p3-magenta: var(--p3-magenta);
   --color-p3-paper: var(--p3-paper);
   --color-p3-line: var(--p3-line);
@@ -56,17 +58,17 @@ body {
 }
 
 ::selection {
-  background: var(--p3-yellow);
+  background: var(--p3-violet-light);
   color: var(--p3-ink);
 }
 
 :focus-visible {
-  outline: 2px solid var(--p3-yellow);
+  outline: 2px solid var(--p3-violet-light);
   outline-offset: 3px;
 }
 
 .p3-focus:focus-visible {
-  outline: 2px solid var(--p3-yellow);
+  outline: 2px solid var(--p3-violet-light);
   outline-offset: 3px;
 }
 
@@ -174,8 +176,8 @@ body {
 
 .p3-card-on {
   transform: translate(-4px, -4px);
-  box-shadow: 8px 8px 0 0 var(--p3-yellow);
-  border-color: var(--p3-yellow);
+  box-shadow: 8px 8px 0 0 var(--p3-violet);
+  border-color: var(--p3-violet-light);
 }
 
 /* Buttons */
@@ -184,8 +186,8 @@ body {
   align-items: center;
   gap: 0.6rem;
   padding: 0.95rem 1.6rem;
-  background: var(--p3-yellow);
-  color: var(--p3-ink);
+  background: var(--p3-violet);
+  color: #fff;
   font: 800 0.8rem/1 var(--font-body, 'Outfit');
   letter-spacing: 0.18em;
   text-transform: uppercase;
@@ -231,8 +233,9 @@ body {
   box-shadow: 4px 4px 0 0 var(--p3-blue);
 }
 
-.p3-sticker--yellow {
-  background: var(--p3-yellow);
+.p3-sticker--violet {
+  background: var(--p3-violet);
+  color: #fff;
   box-shadow: 4px 4px 0 0 var(--p3-blue);
 }
 
@@ -265,7 +268,7 @@ body {
 .p3-tick {
   width: 14px;
   height: 14px;
-  background: var(--p3-yellow);
+  background: var(--p3-violet-light);
   transform: rotate(45deg);
 }
 

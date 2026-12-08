@@ -21,18 +21,18 @@ const Footer = () => {
 
                         <div className="grid grid-cols-2 gap-16 w-full md:w-auto">
                             <div className="space-y-6">
-                                <h4 className="text-xs font-bold text-white uppercase tracking-widest border-b-2 border-p3-yellow pb-2">Navegación</h4>
+                                <h4 className="text-xs font-bold text-white uppercase tracking-widest border-b-2 border-p3-violet-light pb-2">Navegación</h4>
                                 <div className="flex flex-col gap-3 text-xs text-text-muted uppercase font-bold tracking-widest">
-                                    <a href="#proyectos" className="hover:text-p3-yellow transition-colors">Proyectos</a>
-                                    <a href="#sobre-mi" className="hover:text-p3-yellow transition-colors">Sobre mí</a>
-                                    <a href={SITE_LINKS.cv} target="_blank" rel="noopener noreferrer" className="hover:text-p3-yellow transition-colors">Descargar CV</a>
+                                    <a href="#proyectos" className="hover:text-p3-violet-light transition-colors">Proyectos</a>
+                                    <a href="#sobre-mi" className="hover:text-p3-violet-light transition-colors">Sobre mí</a>
+                                    <a href={SITE_LINKS.cv} target="_blank" rel="noopener noreferrer" className="hover:text-p3-violet-light transition-colors">Descargar CV</a>
                                 </div>
                             </div>
                             <div className="space-y-6">
                                 <h4 className="text-xs font-bold text-white uppercase tracking-widest border-b-2 border-p3-blue pb-2">Conectemos</h4>
                                 <p className="text-xs text-text-muted uppercase font-bold tracking-widest leading-loose">
                                     Managua, Nicaragua<br />
-                                    <span className="text-white hover:text-p3-yellow transition-colors cursor-pointer text-wrap break-all sm:break-normal">wilhelmreyes0303@gmail.com</span>
+                                    <span className="text-white hover:text-p3-violet-light transition-colors cursor-pointer text-wrap break-all sm:break-normal">wilhelmreyes0303@gmail.com</span>
                                 </p>
                                 <div className="flex gap-4 pt-2">
                                     <a href={SITE_LINKS.github} target="_blank" rel="noopener noreferrer" className="text-text-muted hover:text-white transition-colors">GitHub</a>

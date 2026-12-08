@@ -59,7 +59,7 @@ const ProjectCard = ({ project }: { project: ProjectProps }) => {
     return (
         <div
             className={`group relative transition-[filter] duration-300 ${isOpen
-                ? 'drop-shadow-[8px_8px_0_var(--p3-yellow)]'
+                ? 'drop-shadow-[8px_8px_0_var(--p3-violet)]'
                 : 'hover:drop-shadow-[8px_8px_0_var(--p3-blue)]'
                 }`}
         >
@@ -84,7 +84,7 @@ const ProjectCard = ({ project }: { project: ProjectProps }) => {
                 <div className="flex flex-grow flex-col space-y-8 p-8 text-left sm:p-10">
                     <div className="flex flex-wrap items-start justify-between gap-6">
                         <h3
-                            className={`min-w-[200px] flex-1 text-3xl uppercase leading-[0.86] tracking-[-0.02em] transition-colors sm:text-4xl ${isOpen ? 'text-p3-yellow' : 'text-white group-hover:text-p3-yellow'}`}
+                            className={`min-w-[200px] flex-1 text-3xl uppercase leading-[0.86] tracking-[-0.02em] transition-colors sm:text-4xl ${isOpen ? 'text-p3-violet-light' : 'text-white group-hover:text-p3-violet-light'}`}
                             style={{ fontFamily: 'var(--font-display)' }}
                         >
                             {project.title}
@@ -116,8 +116,8 @@ const ProjectCard = ({ project }: { project: ProjectProps }) => {
                     </div>
 
                     <div ref={contentRef} className="h-0 overflow-hidden opacity-0">
-                        <div className={`mt-4 border bg-p3-panel p-8 p3-slab transition-colors duration-300 sm:p-10 ${isOpen ? 'border-p3-yellow' : 'border-p3-line'}`}>
-                            <h4 className="mb-6 text-xs font-bold uppercase tracking-[0.3em] text-p3-yellow sm:text-sm">Solución & Impacto</h4>
+                        <div className={`mt-4 border bg-p3-panel p-8 p3-slab transition-colors duration-300 sm:p-10 ${isOpen ? 'border-p3-violet-light' : 'border-p3-line'}`}>
+                            <h4 className="mb-6 text-xs font-bold uppercase tracking-[0.3em] text-p3-violet-light sm:text-sm">Solución & Impacto</h4>
                             <p className="text-lg font-light leading-relaxed text-white sm:text-2xl">
                                 {project.description}
                             </p>
@@ -126,7 +126,7 @@ const ProjectCard = ({ project }: { project: ProjectProps }) => {
 
                     {!isOpen && (
                         <div
-                            className="mt-auto w-full border-t border-p3-line pt-6 text-center text-xs font-bold uppercase tracking-[0.5em] text-white/60 transition-colors duration-300 group-hover:text-p3-yellow sm:text-sm"
+                            className="mt-auto w-full border-t border-p3-line pt-6 text-center text-xs font-bold uppercase tracking-[0.5em] text-white/60 transition-colors duration-300 group-hover:text-p3-violet-light sm:text-sm"
                         >
                             Explorar Proyecto [ + ]
                         </div>

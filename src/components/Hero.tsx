@@ -39,13 +39,13 @@ const Hero = ({ isLoading }: { isLoading?: boolean }) => {
 
             {/* Cut-corner blocks */}
             <div aria-hidden className="pointer-events-none absolute right-[6%] top-[12%] -z-10 hidden h-24 w-24 bg-p3-blue/10 p3-slab md:block" />
-            <div aria-hidden className="pointer-events-none absolute bottom-[8%] right-[14%] -z-10 hidden h-16 w-16 bg-p3-yellow/10 p3-slab-tl md:block" />
+            <div aria-hidden className="pointer-events-none absolute bottom-[8%] right-[14%] -z-10 hidden h-16 w-16 bg-p3-violet/20 p3-slab-tl md:block" />
 
             <div className="mx-auto flex w-full max-w-7xl flex-col items-start justify-center">
                 <div className="max-w-4xl space-y-6">
                     {/* Sticker label */}
                     <span
-                        className="p3-sticker p3-sticker--yellow select-none"
+                        className="p3-sticker p3-sticker--violet select-none"
                         style={{ fontFamily: "var(--font-body)" }}
                     >
                         Java · Spring Boot · Arquitectura de Software

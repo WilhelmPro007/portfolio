@@ -7,7 +7,7 @@ import { useRef, useState } from 'react';
 import { SITE_LINKS } from '@/data/site';
 
 const navLinkClass =
-    "relative py-2 hover:text-p3-yellow after:content-[''] after:absolute after:left-0 after:bottom-0 after:h-[3px] after:w-0 after:bg-p3-yellow after:transition-[width] after:duration-150 hover:after:w-full";
+    "relative py-2 hover:text-p3-violet-light after:content-[''] after:absolute after:left-0 after:bottom-0 after:h-[3px] after:w-0 after:bg-p3-violet-light after:transition-[width] after:duration-150 hover:after:w-full";
 
 const Navbar = () => {
     const navRef = useRef(null);
@@ -91,9 +91,9 @@ const Navbar = () => {
                 className="fixed top-0 left-0 w-screen h-screen bg-p3-ink/98 backdrop-blur-2xl hidden flex-col items-center justify-center space-y-10 z-40"
             >
                 <div className="flex flex-col items-center space-y-8 text-lg font-black uppercase tracking-[0.2em]">
-                    <Link href="#proyectos" className="hover:text-p3-yellow transition-colors">Proyectos</Link>
-                    <Link href="#sobre-mi" className="hover:text-p3-yellow transition-colors">Sobre mí</Link>
-                    <Link href="#contacto" className="hover:text-p3-yellow transition-colors">Contacto</Link>
+                    <Link href="#proyectos" className="hover:text-p3-violet-light transition-colors">Proyectos</Link>
+                    <Link href="#sobre-mi" className="hover:text-p3-violet-light transition-colors">Sobre mí</Link>
+                    <Link href="#contacto" className="hover:text-p3-violet-light transition-colors">Contacto</Link>
                     <Link href={SITE_LINKS.cv} target="_blank" rel="noopener noreferrer" className="p3-btn-ghost inline-block px-8 py-4 text-xs font-extrabold tracking-[0.18em] uppercase">
                         Descargar CV
                     </Link>
