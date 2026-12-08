@@ -4,6 +4,7 @@ import Link from 'next/link';
 import { useGSAP } from '@gsap/react';
 import gsap from 'gsap';
 import { useRef, useState } from 'react';
+import { usePathname } from 'next/navigation';
 import { SITE_LINKS } from '@/data/site';
 
 const navLinkClass =
@@ -11,6 +12,8 @@ const navLinkClass =
 
 const Navbar = () => {
     const navRef = useRef(null);
+    const pathname = usePathname();
+    const anchor = (hash: string) => (pathname === '/' ? hash : `/${hash}`);
     const [isMenuOpen, setIsMenuOpen] = useState(false);
     const menuRef = useRef(null);
 
@@ -65,9 +68,9 @@ const Navbar = () => {
 
                 {/* Desktop Menu */}
                 <div className="hidden md:flex items-center gap-8 text-xs font-bold uppercase tracking-widest">
-                    <Link href="/#proyectos" className={navLinkClass}>Proyectos</Link>
-                    <Link href="/#sobre-mi" className={navLinkClass}>Sobre mí</Link>
-                    <Link href="/#contacto" className={navLinkClass}>Contacto</Link>
+                    <Link href={anchor('#proyectos')} className={navLinkClass}>Proyectos</Link>
+                    <Link href={anchor('#sobre-mi')} className={navLinkClass}>Sobre mí</Link>
+                    <Link href={anchor('#contacto')} className={navLinkClass}>Contacto</Link>
                     <Link href={SITE_LINKS.cv} target="_blank" rel="noopener noreferrer" className="p3-btn">
                         <span>CV</span>
                     </Link>
@@ -91,9 +94,9 @@ const Navbar = () => {
                 className="fixed top-0 left-0 w-screen h-screen bg-p3-ink/98 backdrop-blur-2xl hidden flex-col items-center justify-center space-y-10 z-40"
             >
                 <div className="flex flex-col items-center space-y-8 text-lg font-black uppercase tracking-[0.2em]">
-                    <Link href="/#proyectos" className="hover:text-p3-violet-light transition-colors">Proyectos</Link>
-                    <Link href="/#sobre-mi" className="hover:text-p3-violet-light transition-colors">Sobre mí</Link>
-                    <Link href="/#contacto" className="hover:text-p3-violet-light transition-colors">Contacto</Link>
+                    <Link href={anchor('#proyectos')} className="hover:text-p3-violet-light transition-colors">Proyectos</Link>
+                    <Link href={anchor('#sobre-mi')} className="hover:text-p3-violet-light transition-colors">Sobre mí</Link>
+                    <Link href={anchor('#contacto')} className="hover:text-p3-violet-light transition-colors">Contacto</Link>
                     <Link href={SITE_LINKS.cv} target="_blank" rel="noopener noreferrer" className="p3-btn-ghost inline-block px-8 py-4 text-xs font-extrabold tracking-[0.18em] uppercase">
                         Descargar CV
                     </Link>

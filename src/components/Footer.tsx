@@ -1,6 +1,12 @@
+"use client";
+
 import { SITE_LINKS } from '@/data/site';
+import { usePathname } from 'next/navigation';
 
 const Footer = () => {
+    const pathname = usePathname();
+    const anchor = (hash: string) => (pathname === '/' ? hash : `/${hash}`);
+
     return (
         <footer id="contacto" className="relative py-24 px-8 bg-p3-ink border-t border-p3-line overflow-hidden">
             <div aria-hidden className="p3-halftone pointer-events-none absolute inset-0 opacity-20 -z-10"></div>
@@ -23,8 +29,8 @@ const Footer = () => {
                             <div className="space-y-6">
                                 <h4 className="text-xs font-bold text-white uppercase tracking-widest border-b-2 border-p3-violet-light pb-2">Navegación</h4>
                                 <div className="flex flex-col gap-3 text-xs text-text-muted uppercase font-bold tracking-widest">
-                                    <a href="/#proyectos" className="hover:text-p3-violet-light transition-colors">Proyectos</a>
-                                    <a href="/#sobre-mi" className="hover:text-p3-violet-light transition-colors">Sobre mí</a>
+                                    <a href={anchor('#proyectos')} className="hover:text-p3-violet-light transition-colors">Proyectos</a>
+                                    <a href={anchor('#sobre-mi')} className="hover:text-p3-violet-light transition-colors">Sobre mí</a>
                                     <a href={SITE_LINKS.cv} target="_blank" rel="noopener noreferrer" className="hover:text-p3-violet-light transition-colors">Descargar CV</a>
                                 </div>
                             </div>
