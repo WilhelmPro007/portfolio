@@ -3,16 +3,23 @@ import PROJECTS from "@/data/projects.json";
 
 const ProjectList = () => {
     return (
-        <section id="proyectos" className="py-32 px-8 bg-bg-deep">
+        <section id="proyectos" className="relative py-32 px-8 bg-p3-ink">
+            <div aria-hidden className="p3-diag pointer-events-none absolute inset-0 opacity-10 -z-10"></div>
             <div className="max-w-7xl mx-auto">
                 <div className="flex flex-col md:flex-row md:items-end justify-between mb-24 gap-8 text-left">
                     <div className="space-y-4">
-                        <span className="text-primary-blue font-bold tracking-[0.4em] uppercase text-xs">Portafolio Seleccionado</span>
-                        <h2 className="text-5xl sm:text-7xl font-black uppercase tracking-tighter leading-none">
-                            Solution <br /> <span className="text-primary-blue">Vault</span>
+                        <span className="inline-flex items-center gap-3 text-p3-blue font-extrabold tracking-[0.28em] uppercase text-xs">
+                            <span className="text-p3-yellow">01 /</span>
+                            <span>Portafolio Seleccionado</span>
+                        </span>
+                        <h2
+                            className="text-6xl sm:text-8xl uppercase leading-[0.86] tracking-[-0.02em]"
+                            style={{ fontFamily: 'var(--font-display)' }}
+                        >
+                            Solution <br /> <span className="p3-outline">Vault</span>
                         </h2>
                     </div>
-                    <p className="text-text-muted max-w-lg text-lg leading-relaxed italic border-l-2 border-primary-blue/20 pl-6">
+                    <p className="text-text-muted max-w-lg text-lg leading-relaxed italic border-l-2 border-p3-blue pl-6">
                         Arquitectura y desarrollo end-to-end para convertir procesos reales en productos digitales mantenibles.
                     </p>
                 </div>
