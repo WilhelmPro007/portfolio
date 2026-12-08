@@ -9,7 +9,7 @@ const ProjectList = () => {
                 <div className="flex flex-col md:flex-row md:items-end justify-between mb-24 gap-8 text-left">
                     <div className="space-y-4">
                         <span className="inline-flex items-center gap-3 text-p3-blue font-extrabold tracking-[0.28em] uppercase text-xs">
-                            <span className="text-p3-yellow">01 /</span>
+                            <span className="p3-tick shrink-0" aria-hidden />
                             <span>Portafolio Seleccionado</span>
                         </span>
                         <h2
