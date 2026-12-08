@@ -30,48 +30,70 @@ const Hero = ({ isLoading }: { isLoading?: boolean }) => {
     }, { scope: containerRef, dependencies: [isLoading] });
 
     return (
-        <section ref={containerRef} className="relative min-h-[100vh] flex flex-col justify-center items-center px-8 overflow-hidden">
-            {/* Fondo Decorativo Estilo Persona */}
-            <div className="absolute top-1/2 right-0 -translate-y-1/2 w-1/2 h-full -z-10 opacity-20 hidden md:block">
-                <div className="absolute inset-0 bg-gradient-to-l from-primary-blue/30 to-transparent"></div>
-                <div className="absolute top-1/4 right-10 w-40 h-40 border-2 border-primary-blue/20 rotate-45 animate-pulse"></div>
-            </div>
+        <section ref={containerRef} className="relative flex min-h-[100vh] flex-col justify-center overflow-hidden bg-p3-ink px-6 sm:px-8">
+            {/* Halftone weave */}
+            <div aria-hidden className="pointer-events-none absolute inset-0 -z-10 p3-halftone opacity-[0.12]" />
 
-            <div className="max-w-7xl w-full flex flex-col justify-center items-start">
-                <div className="max-w-4xl space-y-4">
-                    <span className="text-primary-blue font-bold tracking-[0.3em] uppercase text-sm inline-block animate-reveal">
+            {/* 45° stripes on the right */}
+            <div aria-hidden className="pointer-events-none absolute right-0 top-0 -z-10 h-full w-1/3 p3-diag opacity-20" />
+
+            {/* Cut-corner blocks */}
+            <div aria-hidden className="pointer-events-none absolute right-[6%] top-[12%] -z-10 hidden h-24 w-24 bg-p3-blue/10 p3-slab md:block" />
+            <div aria-hidden className="pointer-events-none absolute bottom-[8%] right-[14%] -z-10 hidden h-16 w-16 bg-p3-yellow/10 p3-slab-tl md:block" />
+
+            <div className="mx-auto flex w-full max-w-7xl flex-col items-start justify-center">
+                <div className="max-w-4xl space-y-6">
+                    {/* Sticker label */}
+                    <span
+                        className="p3-sticker p3-sticker--yellow select-none"
+                        style={{ fontFamily: "var(--font-body)" }}
+                    >
                         Java · Spring Boot · Arquitectura de Software
                     </span>
 
-                    <h1 ref={titleRef} className="text-6xl sm:text-8xl font-black tracking-tighter leading-none uppercase">
-                        Wilhelm <br />
-                        <span className="text-transparent border-text stroke-white" style={{ WebkitTextStroke: '1px white' }}>Reyes</span>
+                    {/* Giant Anton title */}
+                    <h1
+                        ref={titleRef}
+                        className="text-[4.5rem] uppercase leading-[0.86] tracking-[-0.02em] sm:text-[8rem] lg:text-[10rem]"
+                        style={{ fontFamily: "var(--font-display)" }}
+                    >
+                        <span className="block text-white" style={{ textShadow: "6px 6px 0 0 var(--p3-blue)" }}>
+                            Wilhelm
+                        </span>
+                        <span className="p3-outline block">Reyes</span>
                     </h1>
 
-                    <p ref={subtitleRef} className="text-lg sm:text-2xl text-text-muted max-w-2xl leading-relaxed">
+                    {/* Hairline separator */}
+                    <div className="h-px w-full max-w-2xl bg-p3-blue/60" />
+
+                    <p
+                        ref={subtitleRef}
+                        className="max-w-2xl text-base leading-relaxed text-text-muted sm:text-lg"
+                        style={{ fontFamily: "var(--font-body)" }}
+                    >
                         <span className="text-white font-bold italic">Java Fullstack Developer & Software Architect</span>
                         <span className="mx-2">—</span>
                         diseño y construyo soluciones completas, desde la arquitectura y el código hasta la automatización y el despliegue en VPS.
                     </p>
 
-                    <div className="pt-8 flex gap-4">
-                        <a
-                            href="#proyectos"
-                            className="px-8 py-4 bg-primary-blue font-bold uppercase tracking-widest text-xs rounded-sm hover:-translate-y-1 transition-transform duration-300 blue-glow"
-                        >
-                            Ver Proyectos
+                    <div className="flex flex-wrap items-center gap-6 pt-4">
+                        <a href="#proyectos" className="p3-btn">
+                            <span>Ver Proyectos</span>
                         </a>
                         <a
                             href={SITE_LINKS.cv}
                             target="_blank"
                             rel="noopener noreferrer"
-                            className="px-8 py-4 border border-white/20 font-bold uppercase tracking-widest text-xs rounded-sm hover:bg-white/5 transition-all duration-300 text-center"
+                            className="p3-btn p3-btn-ghost"
                         >
-                            Descargar CV
+                            <span>Descargar CV</span>
                         </a>
                     </div>
                 </div>
             </div>
+
+            {/* Corner tick */}
+            <div aria-hidden className="pointer-events-none absolute right-6 bottom-6 p3-tick" />
         </section>
     );
 };

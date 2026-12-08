@@ -1,49 +1,78 @@
 @import "tailwindcss";
 
-@font-face {
-  font-family: 'Outfit';
-  src: url('https://fonts.googleapis.com/css2?family=Outfit:wght@100;400;700;900&display=swap');
-}
-
 :root {
-  --primary-blue: #0070FF;
-  --secondary-cyan: #00D1FF;
-  --bg-deep: #0C0C0D;
-  /* Softer Charcoal Black */
-  --bg-darker: #121214;
+  /* Persona 3 palette */
+  --p3-ink: #06060A;
+  --p3-panel: #101018;
+  --p3-blue: #00A3FF;
+  --p3-blue-deep: #0068B8;
+  --p3-yellow: #FFE500;
+  --p3-magenta: #FF2E88;
+  --p3-paper: #F4F2EC;
+  --p3-line: rgba(255, 255, 255, 0.14);
+
+  /* Text */
   --text-main: #FFFFFF;
-  --text-muted: #A1A1AA;
-  /* More readable zinc color */
-  --glass-bg: rgba(255, 255, 255, 0.04);
-  --glass-border: rgba(255, 255, 255, 0.12);
-  --accent-glow: 0 0 25px rgba(0, 112, 255, 0.25);
+  --text-muted: #9AA0AA;
+
+  /* Compatibility aliases remapped to the P3 palette */
+  --primary-blue: var(--p3-blue);
+  --secondary-cyan: var(--p3-blue-deep);
+  --bg-deep: var(--p3-ink);
+  --bg-darker: var(--p3-panel);
+  --glass-bg: rgba(16, 16, 24, 0.72);
+  --glass-border: var(--p3-line);
+  --accent-glow: 4px 4px 0 0 var(--p3-blue);
 }
 
 @theme inline {
   --color-primary-blue: var(--primary-blue);
   --color-secondary-cyan: var(--secondary-cyan);
   --color-bg-deep: var(--bg-deep);
+  --color-bg-darker: var(--bg-darker);
+  --color-text-main: var(--text-main);
   --color-text-muted: var(--text-muted);
-  --font-outfit: 'Outfit', sans-serif;
+
+  --color-p3-ink: var(--p3-ink);
+  --color-p3-panel: var(--p3-panel);
+  --color-p3-blue: var(--p3-blue);
+  --color-p3-blue-deep: var(--p3-blue-deep);
+  --color-p3-yellow: var(--p3-yellow);
+  --color-p3-magenta: var(--p3-magenta);
+  --color-p3-paper: var(--p3-paper);
+  --color-p3-line: var(--p3-line);
+
+  --font-outfit: var(--font-body, 'Outfit');
 }
 
 body {
   background-color: var(--bg-deep);
   color: var(--text-main);
-  font-family: 'Outfit', sans-serif;
+  font-family: var(--font-body, 'Outfit'), sans-serif;
   font-size: 18px;
-  /* Improved base size */
   line-height: 1.7;
-  /* Better readability */
   overflow-x: hidden;
   -webkit-font-smoothing: antialiased;
 }
 
-/* Glassmorphism Utilities */
+::selection {
+  background: var(--p3-yellow);
+  color: var(--p3-ink);
+}
+
+:focus-visible {
+  outline: 2px solid var(--p3-yellow);
+  outline-offset: 3px;
+}
+
+.p3-focus:focus-visible {
+  outline: 2px solid var(--p3-yellow);
+  outline-offset: 3px;
+}
+
+/* Compatibility utilities */
 .glass-effect {
   background: var(--glass-bg);
-  backdrop-filter: blur(12px);
-  -webkit-backdrop-filter: blur(12px);
   border: 1px solid var(--glass-border);
 }
 
@@ -65,7 +94,7 @@ body {
   border-radius: 10px;
 }
 
-/* Animaciones Base */
+/* Base animations */
 @keyframes reveal {
   from {
     opacity: 0;
@@ -83,9 +112,16 @@ body {
     opacity: 0.1;
     transform: scale(1);
   }
+
   50% {
     opacity: 0.3;
     transform: scale(1.05);
+  }
+}
+
+@keyframes p3-marquee {
+  to {
+    transform: translateX(-50%);
   }
 }
 
@@ -95,4 +131,162 @@ body {
 
 .animate-pulse-slow {
   animation: pulse-slow 4s ease-in-out infinite;
+}
+
+/* Persona 3 patterns */
+.p3-halftone {
+  background-image: radial-gradient(rgba(255, 255, 255, 0.16) 1px, transparent 1.2px);
+  background-size: 6px 6px;
+}
+
+.p3-halftone-blue {
+  background-image: radial-gradient(rgba(0, 163, 255, 0.35) 1px, transparent 1.2px);
+  background-size: 7px 7px;
+}
+
+.p3-diag {
+  background-image: repeating-linear-gradient(-45deg, transparent 0 10px, rgba(0, 163, 255, 0.35) 10px 12px);
+}
+
+/* Cut-corner slabs */
+.p3-slab {
+  clip-path: polygon(0 0, 100% 0, 100% calc(100% - 26px), calc(100% - 26px) 100%, 0 100%);
+}
+
+.p3-slab-tl {
+  clip-path: polygon(26px 0, 100% 0, 100% 100%, 0 100%, 0 26px);
+}
+
+/* Cards */
+.p3-card {
+  background: var(--p3-panel);
+  border: 1px solid var(--p3-line);
+  clip-path: polygon(0 0, 100% 0, 100% calc(100% - 26px), calc(100% - 26px) 100%, 0 100%);
+  transition: transform 0.35s, box-shadow 0.35s, border-color 0.35s;
+}
+
+.p3-card:hover,
+.p3-card:focus-within {
+  transform: translate(-4px, -4px);
+  box-shadow: 8px 8px 0 0 var(--p3-blue);
+  border-color: var(--p3-blue);
+}
+
+.p3-card-on {
+  transform: translate(-4px, -4px);
+  box-shadow: 8px 8px 0 0 var(--p3-yellow);
+  border-color: var(--p3-yellow);
+}
+
+/* Buttons */
+.p3-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6rem;
+  padding: 0.95rem 1.6rem;
+  background: var(--p3-yellow);
+  color: var(--p3-ink);
+  font: 800 0.8rem/1 var(--font-body, 'Outfit');
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  transform: skewX(-8deg);
+  box-shadow: 6px 6px 0 0 var(--p3-blue);
+  border: 2px solid var(--p3-ink);
+  text-decoration: none;
+  transition: transform 0.25s, box-shadow 0.25s, background-color 0.25s, color 0.25s;
+}
+
+.p3-btn:hover {
+  transform: skewX(-8deg) translate(-2px, -2px);
+  box-shadow: 9px 9px 0 0 var(--p3-blue);
+}
+
+.p3-btn > span {
+  transform: skewX(8deg);
+}
+
+.p3-btn-ghost {
+  background: transparent;
+  color: #fff;
+  border: 2px solid #fff;
+  box-shadow: 6px 6px 0 0 rgba(255, 255, 255, 0.18);
+}
+
+.p3-btn-ghost:hover {
+  background: #fff;
+  color: var(--p3-ink);
+  box-shadow: 9px 9px 0 0 rgba(255, 255, 255, 0.18);
+}
+
+/* Stickers */
+.p3-sticker {
+  display: inline-block;
+  background: var(--p3-paper);
+  color: var(--p3-ink);
+  padding: 0.4rem 0.8rem;
+  font: 800 0.7rem/1 var(--font-body, 'Outfit');
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  transform: rotate(-2deg);
+  box-shadow: 4px 4px 0 0 var(--p3-blue);
+}
+
+.p3-sticker--yellow {
+  background: var(--p3-yellow);
+  box-shadow: 4px 4px 0 0 var(--p3-blue);
+}
+
+/* Hollow display text */
+.p3-outline {
+  color: transparent;
+  -webkit-text-stroke: 2px #fff;
+}
+
+.p3-outline-blue {
+  color: transparent;
+  -webkit-text-stroke: 2px var(--p3-blue);
+}
+
+@media (max-width: 640px) {
+  .p3-outline {
+    -webkit-text-stroke: 1.5px #fff;
+  }
+
+  .p3-outline-blue {
+    -webkit-text-stroke: 1.5px var(--p3-blue);
+  }
+}
+
+/* Lines and marks */
+.p3-keyline {
+  border: 1px solid var(--p3-line);
+}
+
+.p3-tick {
+  width: 14px;
+  height: 14px;
+  background: var(--p3-yellow);
+  transform: rotate(45deg);
+}
+
+/* Running tape */
+.p3-marquee {
+  overflow: hidden;
+}
+
+.p3-marquee > * {
+  display: flex;
+  gap: 3rem;
+  white-space: nowrap;
+  animation: p3-marquee 28s linear infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .p3-marquee,
+  .p3-marquee > *,
+  .animate-reveal,
+  .animate-pulse-slow {
+    animation: none !important;
+    transition-duration: 0.01ms !important;
+  }
 }

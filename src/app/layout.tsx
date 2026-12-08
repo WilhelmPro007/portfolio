@@ -1,5 +1,20 @@
 import type { Metadata } from "next";
+import { Anton, Outfit } from "next/font/google";
 import "./globals.css";
+
+const display = Anton({
+  subsets: ["latin"],
+  weight: "400",
+  variable: "--font-display",
+  display: "swap",
+});
+
+const body = Outfit({
+  subsets: ["latin"],
+  weight: ["300", "400", "500", "600", "700", "800", "900"],
+  variable: "--font-body",
+  display: "swap",
+});
 
 export const metadata: Metadata = {
   title: "Wilhelm Reyes | Java Fullstack Developer & Software Architect",
@@ -12,7 +27,7 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="es">
+    <html lang="es" className={`${display.variable} ${body.variable}`}>
       <body className="antialiased">
         {children}
       </body>
