@@ -23,8 +23,8 @@ const Footer = () => {
                             <div className="space-y-6">
                                 <h4 className="text-xs font-bold text-white uppercase tracking-widest border-b-2 border-p3-violet-light pb-2">Navegación</h4>
                                 <div className="flex flex-col gap-3 text-xs text-text-muted uppercase font-bold tracking-widest">
-                                    <a href="#proyectos" className="hover:text-p3-violet-light transition-colors">Proyectos</a>
-                                    <a href="#sobre-mi" className="hover:text-p3-violet-light transition-colors">Sobre mí</a>
+                                    <a href="/#proyectos" className="hover:text-p3-violet-light transition-colors">Proyectos</a>
+                                    <a href="/#sobre-mi" className="hover:text-p3-violet-light transition-colors">Sobre mí</a>
                                     <a href={SITE_LINKS.cv} target="_blank" rel="noopener noreferrer" className="hover:text-p3-violet-light transition-colors">Descargar CV</a>
                                 </div>
                             </div>
