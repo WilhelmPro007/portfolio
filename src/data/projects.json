@@ -62,5 +62,18 @@
     ],
     "imageUrl": "/projects/neoarkcapitalLanding.png",
     "liveUrl": "https://www.neoarkcapital.io/"
+  },
+  {
+    "title": "Gnomo Studios",
+    "impact": "Experiencias web de alto rendimiento para estudios creativos.",
+    "description": "Desarrollé e integré interfaces con Vite y ejercí QA técnico sobre experiencias web premium, alineando decisiones de implementación, rendimiento y despliegue con los estándares visuales del estudio.",
+    "tags": [
+      "Frontend",
+      "Vite",
+      "QA",
+      "Deployment"
+    ],
+    "imageUrl": "/projects/gnomostudioLanding.png",
+    "liveUrl": "https://gnomostudio.com/"
   }
 ]
