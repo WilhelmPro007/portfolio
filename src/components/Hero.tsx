@@ -31,7 +31,7 @@ const Hero = ({ isLoading }: { isLoading?: boolean }) => {
     }, { scope: containerRef, dependencies: [isLoading] });
 
     return (
-        <section ref={containerRef} className="relative flex min-h-[100vh] flex-col justify-center overflow-hidden bg-p3-ink px-6 sm:px-8">
+        <section ref={containerRef} className="relative flex min-h-[100svh] pt-[clamp(88px,12vh,140px)] flex-col justify-center overflow-hidden bg-p3-ink px-6 sm:px-8">
             {/* Halftone weave */}
             <div aria-hidden className="pointer-events-none absolute inset-0 -z-10 p3-halftone opacity-[0.12]" />
 

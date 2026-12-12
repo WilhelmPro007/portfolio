@@ -459,3 +459,21 @@ body {
 @media (max-width: 1279px) {
   .p3-arch { max-width: 400px; }
 }
+
+/* Escena isométrica del hero */
+.iso-grid__line { stroke: #fff; stroke-opacity: .075; stroke-width: 1; fill: none; }
+.iso-wire { stroke: #fff; stroke-opacity: .42; stroke-width: 1.3; fill: none; stroke-linejoin: round; }
+.iso-wire--hidden { stroke: #fff; stroke-opacity: .14; stroke-width: 1.1; fill: none; stroke-dasharray: 3 4; }
+.iso-wire--accent { stroke: #A855F7; stroke-opacity: .95; stroke-width: 1.8; fill: none; stroke-linejoin: round; }
+.iso-frontier { stroke: #A855F7; stroke-opacity: .22; stroke-width: 1; fill: none; stroke-dasharray: 6 7; }
+.iso-link { stroke: #fff; stroke-opacity: .28; stroke-width: 1.1; fill: none; }
+.iso-link--faint { stroke-opacity: .12; }
+.iso-label { fill: #8b8b96; font-family: var(--font-body); font-size: 11px; font-weight: 700; letter-spacing: .16em; text-transform: uppercase; text-anchor: middle; }
+.iso-label--accent { fill: #c99cff; }
+.p3-iso { width: 100%; max-width: 520px; margin-inline: auto; }
+.p3-iso svg { display: block; width: 100%; height: auto; overflow: visible; }
+
+@media (prefers-reduced-motion: reduce) {
+  .p3-iso,
+  .p3-iso * { animation: none !important; }
+}
