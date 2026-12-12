@@ -477,3 +477,37 @@ body {
   .p3-iso,
   .p3-iso * { animation: none !important; }
 }
+
+/* ── Escena isometrica del hero (SVG + CSS, sin JS) ───────────────────── */
+.p3-iso {
+  width: 100%;
+  max-width: 520px;
+  margin-inline: auto;
+}
+
+.p3-iso svg { display: block; width: 100%; height: auto; overflow: visible; }
+
+.iso-grid__line { stroke: #fff; stroke-opacity: 0.13; stroke-width: 1; fill: none; }
+.iso-wire { stroke: #fff; stroke-opacity: 0.55; stroke-width: 1.4; fill: none; stroke-linejoin: round; }
+.iso-wire--hidden { stroke: #fff; stroke-opacity: 0.16; stroke-width: 1.1; fill: none; stroke-dasharray: 3 4; }
+.iso-wire--accent { stroke: var(--p3-violet-light); stroke-opacity: 0.95; stroke-width: 1.6; fill: none; stroke-linejoin: round; }
+.iso-frontier { stroke: var(--p3-violet-light); stroke-opacity: 0.22; stroke-width: 1; fill: none; stroke-dasharray: 6 7; }
+.iso-link { stroke: #fff; stroke-opacity: 0.5; stroke-width: 1.2; fill: none; }
+.iso-link--faint { stroke-opacity: 0.12; }
+.iso-label {
+  fill: #8b8b96;
+  font-family: var(--font-body), sans-serif;
+  font-size: 15px;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  text-anchor: middle;
+}
+.iso-label--accent { fill: #c99cff; }
+.iso-label--note {
+  fill: #b9b9c4;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: none;
+}
