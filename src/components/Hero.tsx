@@ -42,7 +42,7 @@ const Hero = ({ isLoading }: { isLoading?: boolean }) => {
             <div aria-hidden className="pointer-events-none absolute right-[6%] top-[12%] -z-10 hidden h-24 w-24 bg-p3-blue/10 p3-slab md:block" />
             <div aria-hidden className="pointer-events-none absolute bottom-[8%] right-[14%] -z-10 hidden h-16 w-16 bg-p3-violet/20 p3-slab-tl md:block" />
 
-            <div className="mx-auto flex w-full max-w-7xl flex-col items-start justify-center lg:grid lg:grid-cols-[minmax(0,1fr)_420px] lg:items-center lg:gap-12">
+            <div className="mx-auto flex w-full max-w-7xl flex-col items-start justify-center lg:grid lg:grid-cols-[minmax(0,1fr)_minmax(420px,540px)] lg:items-center lg:gap-12">
                 <div className="max-w-4xl space-y-6">
                     {/* Sticker label */}
                     <span

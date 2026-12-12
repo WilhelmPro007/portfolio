@@ -481,33 +481,60 @@ body {
 /* ── Escena isometrica del hero (SVG + CSS, sin JS) ───────────────────── */
 .p3-iso {
   width: 100%;
-  max-width: 520px;
+  max-width: 600px;
   margin-inline: auto;
 }
 
 .p3-iso svg { display: block; width: 100%; height: auto; overflow: visible; }
 
-.iso-grid__line { stroke: #fff; stroke-opacity: 0.13; stroke-width: 1; fill: none; }
-.iso-wire { stroke: #fff; stroke-opacity: 0.55; stroke-width: 1.4; fill: none; stroke-linejoin: round; }
-.iso-wire--hidden { stroke: #fff; stroke-opacity: 0.16; stroke-width: 1.1; fill: none; stroke-dasharray: 3 4; }
-.iso-wire--accent { stroke: var(--p3-violet-light); stroke-opacity: 0.95; stroke-width: 1.6; fill: none; stroke-linejoin: round; }
-.iso-frontier { stroke: var(--p3-violet-light); stroke-opacity: 0.22; stroke-width: 1; fill: none; stroke-dasharray: 6 7; }
-.iso-link { stroke: #fff; stroke-opacity: 0.5; stroke-width: 1.2; fill: none; }
-.iso-link--faint { stroke-opacity: 0.12; }
-.iso-label {
-  fill: #8b8b96;
-  font-family: var(--font-body), sans-serif;
-  font-size: 15px;
-  font-weight: 700;
-  letter-spacing: 0.16em;
-  text-transform: uppercase;
-  text-anchor: middle;
+.iso-grid__line { stroke: #fff; stroke-opacity: 0.16; stroke-width: 1; fill: none; }
+.iso-grid__line--minor { stroke-opacity: 0.05; }
+.iso-shadow { stroke: #fff; stroke-opacity: 0.07; stroke-width: 1; fill: rgba(255, 255, 255, 0.02); }
+.iso-wire { stroke: #fff; stroke-opacity: 0.78; stroke-width: 1.6; fill: none; stroke-linejoin: round; stroke-linecap: round; }
+.iso-wire--hidden { stroke: #fff; stroke-opacity: 0.20; stroke-width: 1.1; fill: none; stroke-dasharray: 3 4; }
+.iso-wire--accent {
+  stroke: #B26BFF;
+  stroke-width: 2.4;
+  fill: none;
+  stroke-linejoin: round;
+  filter: drop-shadow(0 0 14px rgba(168, 85, 247, 0.75));
 }
-.iso-label--accent { fill: #c99cff; }
-.iso-label--note {
-  fill: #b9b9c4;
+.iso-link {
+  stroke: #fff;
+  stroke-opacity: 0.30;
+  stroke-width: 1.1;
+  fill: none;
+  stroke-dasharray: 5 5;
+  animation: iso-flow 1.6s linear infinite;
+}
+.iso-arrow { stroke: #fff; stroke-opacity: 0.85; stroke-width: 1.7; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+.iso-packet { fill: var(--p3-violet-light); animation: iso-travel 2.6s cubic-bezier(0.4, 0, 0.6, 1) infinite; }
+.iso-packet--2 { animation-delay: 1.3s; }
+.iso-orbit { stroke: rgba(168, 85, 247, 0.45); stroke-width: 1; fill: none; stroke-dasharray: 2 6; animation: iso-spin 26s linear infinite; transform-origin: center; }
+.iso-tag rect { fill: rgba(6, 6, 10, 0.72); stroke: rgba(255, 255, 255, 0.16); stroke-width: 1; }
+.iso-tag text {
+  fill: #f0f0f5;
+  font-family: var(--font-body), sans-serif;
   font-size: 12px;
-  font-weight: 600;
-  letter-spacing: 0.1em;
-  text-transform: none;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+.iso-tag--accent rect { fill: rgba(106, 13, 173, 0.28); stroke: rgba(168, 85, 247, 0.55); }
+.iso-tag--accent text { fill: #ffffff; }
+.iso-note { fill: #e8e8ef; font-family: var(--font-body), sans-serif; font-size: 15px; font-weight: 600; letter-spacing: 0.04em; }
+.iso-leader { stroke: rgba(255, 255, 255, 0.25); stroke-width: 1; stroke-dasharray: 2 3; }
+
+@keyframes iso-flow { to { stroke-dashoffset: -20; } }
+@keyframes iso-travel {
+  0% { transform: translate(0, 0); opacity: 0; }
+  12% { opacity: 1; }
+  88% { opacity: 1; }
+  100% { transform: translate(var(--dx), var(--dy)); opacity: 0; }
+}
+@keyframes iso-spin { to { transform: rotate(360deg); } }
+
+@media (prefers-reduced-motion: reduce) {
+  .iso-link, .iso-packet, .iso-orbit { animation: none !important; }
+  .iso-packet { opacity: 0.85; }
 }
