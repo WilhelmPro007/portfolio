@@ -93,7 +93,7 @@ const Hero = ({ isLoading }: { isLoading?: boolean }) => {
                 </div>
 
                 {/* Diagrama de arquitectura — datos reales del sistema */}
-                <div className="mt-10 hidden w-full max-w-[400px] self-center md:block lg:mt-0 lg:max-w-none lg:self-auto">
+                <div className="mt-6 hidden w-full max-w-[370px] self-center md:block lg:mt-0 lg:max-w-none lg:self-auto">
                     <ArchDiagram />
                 </div>
             </div>

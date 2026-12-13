@@ -559,8 +559,8 @@ body {
 /* Tablet apilado: que el diagrama no quede pegado al borde inferior. */
 @media (min-width: 768px) and (max-width: 1023px) {
   /* apilado: el diagrama entra completo y con aire dentro del primer pantallazo */
-  .p3-hero { padding-top: 84px; padding-bottom: 40px; }
-  .p3-hero .p3-iso { max-width: 400px; }
-  .p3-hero .p3-hero-title { font-size: clamp(3.4rem, 7vw, 5rem); }
+  .p3-hero { padding-top: 74px; padding-bottom: 12px; }
+  .p3-hero .p3-iso { max-width: 370px; }
+  .p3-hero .p3-hero-title { font-size: clamp(3.1rem, 6.3vw, 4.6rem); }
   .p3-hero .p3-hero-body { gap: 1rem; }
 }
