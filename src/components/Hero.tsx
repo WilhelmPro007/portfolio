@@ -43,7 +43,7 @@ const Hero = ({ isLoading }: { isLoading?: boolean }) => {
             <div aria-hidden className="pointer-events-none absolute bottom-[8%] right-[14%] -z-10 hidden h-16 w-16 bg-p3-violet/20 p3-slab-tl md:block" />
 
             <div className="mx-auto flex w-full max-w-7xl flex-col items-start justify-center lg:grid lg:grid-cols-[minmax(0,1fr)_minmax(360px,460px)] lg:items-center lg:gap-10 xl:grid-cols-[minmax(0,1fr)_minmax(420px,540px)] xl:gap-12">
-                <div className="max-w-4xl space-y-6">
+                <div className="max-w-4xl space-y-5 md:space-y-4">
                     {/* Sticker label */}
                     <span
                         className="p3-sticker p3-sticker--violet select-none"
@@ -55,7 +55,7 @@ const Hero = ({ isLoading }: { isLoading?: boolean }) => {
                     {/* Giant Anton title */}
                     <h1
                         ref={titleRef}
-                        className="p3-hero-title text-[4.5rem] uppercase leading-[0.86] tracking-[-0.02em] sm:text-[6rem] lg:text-[8rem] xl:text-[10rem]"
+                        className="p3-hero-title text-[5rem] uppercase leading-[0.86] tracking-[-0.02em] sm:text-[6rem] md:text-[6rem] lg:text-[6rem] xl:text-[7.5rem] 2xl:text-[9.5rem]"
                         style={{ fontFamily: "var(--font-display)" }}
                     >
                         <span className="block text-white" style={{ textShadow: "6px 6px 0 0 var(--p3-blue)" }}>

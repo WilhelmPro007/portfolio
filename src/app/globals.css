@@ -226,7 +226,7 @@ body {
   background: var(--p3-paper);
   color: var(--p3-ink);
   padding: 0.4rem 0.8rem;
-  font: 800 0.7rem/1 var(--font-body, 'Outfit');
+  font: 800 0.54rem/1 var(--font-body, 'Outfit');
   letter-spacing: 0.16em;
   text-transform: uppercase;
   transform: rotate(-2deg);
@@ -546,21 +546,36 @@ body {
    parrafo y los botones entren en el primer pantallazo. */
 @media (max-height: 820px) and (min-width: 1024px) {
   .p3-hero { padding-top: 88px; }
-  .p3-hero .p3-hero-title { font-size: clamp(5rem, 11vh, 8rem); line-height: 0.88; }
-  .p3-hero .p3-iso { max-width: 440px; }
+  .p3-hero .p3-hero-title { font-size: 5.8rem; line-height: 0.88; }
+  .p3-hero .p3-iso { max-width: 400px; }
 }
 
 @media (max-height: 720px) and (min-width: 1024px) {
   .p3-hero { padding-top: 80px; }
-  .p3-hero .p3-hero-title { font-size: clamp(4.2rem, 9.5vh, 6.5rem); }
-  .p3-hero .p3-iso { max-width: 400px; }
+  .p3-hero .p3-hero-title { font-size: 4.6rem; }
+  .p3-hero .p3-iso { max-width: 350px; }
+  .p3-hero .p3-sticker { font-size: 0.52rem !important; }
 }
 
 /* Tablet apilado: que el diagrama no quede pegado al borde inferior. */
 @media (min-width: 768px) and (max-width: 1023px) {
   /* apilado: el diagrama entra completo y con aire dentro del primer pantallazo */
   .p3-hero { padding-top: 74px; padding-bottom: 12px; }
-  .p3-hero .p3-iso { max-width: 370px; }
-  .p3-hero .p3-hero-title { font-size: clamp(3.1rem, 6.3vw, 4.6rem); }
+  .p3-hero .p3-iso { max-width: 320px; }
+  .p3-hero .p3-hero-title { font-size: 6rem; }
   .p3-hero .p3-hero-body { gap: 1rem; }
+}
+
+/* La etiqueta es de tamano fijo: en movil un punto menor para que no gane
+   al nombre, y desde 640 una sola linea. */
+@media (min-width: 640px) {
+  .p3-sticker { font-size: 0.6rem !important; white-space: nowrap; }
+}
+@media (min-width: 1536px) {
+  .p3-sticker { font-size: 0.8rem !important; }
+}
+
+/* Tablet: el badge se ajusta para no pasar al nombre (van a la par). */
+@media (min-width: 768px) and (max-width: 1023px) {
+  .p3-hero .p3-sticker { font-size: 0.56rem !important; }
 }

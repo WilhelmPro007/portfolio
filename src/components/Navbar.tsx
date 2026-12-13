@@ -63,7 +63,7 @@ const Navbar = () => {
                         WR
                     </a>
                     <a href="#" className="hidden sm:inline-block h-4 w-[1px] bg-p3-line mx-2"></a>
-                    <a href="#" className="hidden sm:inline-block text-sm font-semibold tracking-widest uppercase">Wilhelm Reyes</a>
+                    <a href="#" className="inline-block text-[0.62rem] sm:text-sm font-semibold tracking-[0.18em] sm:tracking-widest uppercase whitespace-nowrap">Wilhelm Reyes</a>
                 </div>
 
                 {/* Desktop Menu */}
