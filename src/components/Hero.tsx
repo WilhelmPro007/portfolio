@@ -31,7 +31,7 @@ const Hero = ({ isLoading }: { isLoading?: boolean }) => {
     }, { scope: containerRef, dependencies: [isLoading] });
 
     return (
-        <section ref={containerRef} className="relative flex min-h-[100svh] pt-[clamp(88px,12vh,140px)] flex-col justify-center overflow-hidden bg-p3-ink px-6 sm:px-8">
+        <section ref={containerRef} className="p3-hero relative flex min-h-[100svh] pt-[clamp(88px,12vh,140px)] flex-col justify-center overflow-hidden bg-p3-ink px-6 sm:px-8">
             {/* Halftone weave */}
             <div aria-hidden className="pointer-events-none absolute inset-0 -z-10 p3-halftone opacity-[0.12]" />
 
@@ -42,7 +42,7 @@ const Hero = ({ isLoading }: { isLoading?: boolean }) => {
             <div aria-hidden className="pointer-events-none absolute right-[6%] top-[12%] -z-10 hidden h-24 w-24 bg-p3-blue/10 p3-slab md:block" />
             <div aria-hidden className="pointer-events-none absolute bottom-[8%] right-[14%] -z-10 hidden h-16 w-16 bg-p3-violet/20 p3-slab-tl md:block" />
 
-            <div className="mx-auto flex w-full max-w-7xl flex-col items-start justify-center lg:grid lg:grid-cols-[minmax(0,1fr)_minmax(420px,540px)] lg:items-center lg:gap-12">
+            <div className="mx-auto flex w-full max-w-7xl flex-col items-start justify-center lg:grid lg:grid-cols-[minmax(0,1fr)_minmax(360px,460px)] lg:items-center lg:gap-10 xl:grid-cols-[minmax(0,1fr)_minmax(420px,540px)] xl:gap-12">
                 <div className="max-w-4xl space-y-6">
                     {/* Sticker label */}
                     <span
@@ -55,7 +55,7 @@ const Hero = ({ isLoading }: { isLoading?: boolean }) => {
                     {/* Giant Anton title */}
                     <h1
                         ref={titleRef}
-                        className="text-[4.5rem] uppercase leading-[0.86] tracking-[-0.02em] sm:text-[8rem] lg:text-[10rem]"
+                        className="p3-hero-title text-[4.5rem] uppercase leading-[0.86] tracking-[-0.02em] sm:text-[6rem] lg:text-[8rem] xl:text-[10rem]"
                         style={{ fontFamily: "var(--font-display)" }}
                     >
                         <span className="block text-white" style={{ textShadow: "6px 6px 0 0 var(--p3-blue)" }}>
@@ -93,7 +93,7 @@ const Hero = ({ isLoading }: { isLoading?: boolean }) => {
                 </div>
 
                 {/* Diagrama de arquitectura — datos reales del sistema */}
-                <div className="hidden lg:block">
+                <div className="mt-10 hidden w-full max-w-[400px] self-center md:block lg:mt-0 lg:max-w-none lg:self-auto">
                     <ArchDiagram />
                 </div>
             </div>

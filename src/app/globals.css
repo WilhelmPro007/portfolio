@@ -538,3 +538,29 @@ body {
   .iso-link, .iso-packet, .iso-orbit { animation: none !important; }
   .iso-packet { opacity: 0.85; }
 }
+
+/* ── Ajustes del hero por viewport ──────────────────────────────────────
+   El layout de dos columnas solo existe desde lg. Entre 768 y 1023 el
+   diagrama baja debajo del texto, centrado, para no dejar media pantalla
+   vacia. En pantallas de poca altura el titular se reduce para que el
+   parrafo y los botones entren en el primer pantallazo. */
+@media (max-height: 820px) and (min-width: 1024px) {
+  .p3-hero { padding-top: 88px; }
+  .p3-hero .p3-hero-title { font-size: clamp(5rem, 11vh, 8rem); line-height: 0.88; }
+  .p3-hero .p3-iso { max-width: 440px; }
+}
+
+@media (max-height: 720px) and (min-width: 1024px) {
+  .p3-hero { padding-top: 80px; }
+  .p3-hero .p3-hero-title { font-size: clamp(4.2rem, 9.5vh, 6.5rem); }
+  .p3-hero .p3-iso { max-width: 400px; }
+}
+
+/* Tablet apilado: que el diagrama no quede pegado al borde inferior. */
+@media (min-width: 768px) and (max-width: 1023px) {
+  /* apilado: el diagrama entra completo y con aire dentro del primer pantallazo */
+  .p3-hero { padding-top: 84px; padding-bottom: 40px; }
+  .p3-hero .p3-iso { max-width: 400px; }
+  .p3-hero .p3-hero-title { font-size: clamp(3.4rem, 7vw, 5rem); }
+  .p3-hero .p3-hero-body { gap: 1rem; }
+}
