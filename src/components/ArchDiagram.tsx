@@ -159,7 +159,7 @@ const ArchDiagram = () => (
         <circle className="iso-packet iso-packet--2" cx="276.1" cy="211.8" r="3.2" style={{ '--dx': '-5.9px', '--dy': '67.3px' } as CSSProperties}/>
         <path className="iso-orbit" d="M356.1 203.0 L345.5 207.6 L333.8 211.5 L321.2 214.6 L307.8 216.9 L294.0 218.3 L280.0 218.7 L266.0 218.3 L252.2 216.9 L238.8 214.6 L226.2 211.5 L214.5 207.6 L204.0 203.0 L194.7 197.7 L186.9 191.8 L180.6 185.5 L176.1 178.9 L173.4 172.0 L172.4 164.9 L173.4 157.9 L176.1 151.0 L180.6 144.4 L186.9 138.1 L194.7 132.2 L203.9 126.9 L214.5 122.3 L226.2 118.4 L238.8 115.3 L252.2 113.0 L266.0 111.6 L280.0 111.2 L294.0 111.6 L307.8 113.0 L321.2 115.3 L333.8 118.4 L345.5 122.3 L356.0 126.9 L365.3 132.2 L373.1 138.1 L379.4 144.4 L383.9 151.0 L386.6 157.9 L387.6 164.9 L386.6 172.0 L383.9 178.9 L379.4 185.5 L373.1 191.8 L365.3 197.7 Z"/>
         <g className="iso-tag"><rect x="89.3" y="62.3" width="73.2" height="19" rx="2"/><text x="125.9" y="76.3" textAnchor="middle">POSTGRES</text></g>
-        <g className="iso-tag iso-tag--accent"><rect x="228.6" y="78.8" width="102.8" height="19" rx="2"/><text x="280.0" y="92.8" textAnchor="middle">API · NESTJS</text></g>
+        <g className="iso-tag iso-tag--accent"><rect x="228.6" y="78.8" width="102.8" height="19" rx="2"/><text x="280.0" y="92.8" textAnchor="middle">API · BACKEND</text></g>
         <g className="iso-tag"><rect x="417.1" y="114.9" width="80.6" height="19" rx="2"/><text x="457.4" y="128.9" textAnchor="middle">APP MÓVIL</text></g>
         <g className="iso-tag"><rect x="209.9" y="254.4" width="132.4" height="19" rx="2"/><text x="276.1" y="268.4" textAnchor="middle">SOLANA · STELLAR</text></g>
         <text className="iso-note" x="457.4" y="161.6" textAnchor="middle">llaves en el chip</text>
